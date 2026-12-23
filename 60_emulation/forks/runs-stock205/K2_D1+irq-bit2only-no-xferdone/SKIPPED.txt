@@ -1,0 +1,2 @@
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock205/osos-body.bin
+see /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/INPUTS.md

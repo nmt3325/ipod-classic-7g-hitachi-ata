@@ -1,0 +1,16 @@
+1  Raw Read Error Rate: 100,100 0
+3  Spin-Up Time: 253,253 1 Avg: 1318
+4  Start/Stop Count: 100,100 168
+5  Reallocated Sector Count: 100,100 0
+7  Seek Error Rate: 100,100 0
+8  Seek Time Performance: 100,100 0
+9  Power-On Hours Count: 100,100 0
+10  Spin-Up Retry Count: 100,100 0
+12  Power Cycle Count: 100,100 162
+192  Power-Off Retract Count: 100,100 31
+193  Load/Unload Cycle Count: 100,100 184
+194  HDA Temperature: 240,240 25 -/+: 25/36
+196  Reallocated Event Count: 100,100 0
+197  Current Pending Sector Count: 100,100 0
+199  UDMA CRC Error Count: 200,200 0
+220  Disk Shift: 85,85 23709 2

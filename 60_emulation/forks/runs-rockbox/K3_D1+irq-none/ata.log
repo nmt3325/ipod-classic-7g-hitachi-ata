@@ -1,0 +1,76 @@
+t=          0us PROFILE identify=/home/denken/ipod7g-hitachi-investigation/10_hitachi/ata/identify_info.bin smart=(qemu default) strict=1 no_lba48=0 busy_ms=0 image_sectors=78140160
+t=          0us PROFILE irq model: ATA_IRQ bits per INTRQ=0x00 (fork default 0x05, pre-fork 0x01) devirq_nondata=1 devirq_delay_ms=0 (ASSUMPTION, not a measured property)
+t=          0us PROFILE id: w47=0x8010 w49=0x0f00 w53=0x0007 w60-61=78140160 w63=0x0007 w64=0x0003 w82=0x7069 w83=0x7408 w84=0x6002 w85=0x7069 w86=0x3408 w88=0x0407 w93=0x0000 w100-103=78140160 w106=0x0000 w255=0xd6a5
+t=      34278us REG ATA_CFG = 0x00000001
+t=      52228us REG ATA_CFG = 0x00000000
+t=      72187us REG ATA_SWRST = 0x00000001
+t=      92140us REG ATA_SWRST = 0x00000000
+t=     412471us REG ATA_PIO_TIME = 0x000191f7
+t=     412627us REG ATA_CFG = 0x00000040
+t=     413223us #1 CMD 0xec IDENTIFY DEVICE             feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=     413249us INTRQ after CMD 0xec: status=0x58 error=0x00
+t=     413265us     -> status=0x58 error=0x00
+t=     414511us REG ATA_PIO_TIME = 0x00002072
+t=     414731us REG ATA_UDMA_TIME = 0x02030a52
+t=     415062us #2 CMD 0xef SET FEATURES                feat=0x03 cnt=66 lba=1 dev=0xa0 [transfer mode UDMA2] => executed by drive model
+t=     415076us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     415085us     -> status=0x50 error=0x00
+t=     415192us #3 CMD 0xef SET FEATURES                feat=0x02 cnt=256 lba=1 dev=0xa0 [sub 0x02 value 0x00] => executed by drive model
+t=     415204us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     415220us     -> status=0x50 error=0x00
+t=     415301us #4 CMD 0xef SET FEATURES                feat=0xaa cnt=256 lba=1 dev=0xa0 [sub 0xaa value 0x00] => executed by drive model
+t=     415313us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     415321us     -> status=0x50 error=0x00
+t=     415383us #5 CMD 0xef SET FEATURES                feat=0x05 cnt=128 lba=1 dev=0xa0 [sub 0x05 value 0x80] => executed by drive model
+t=     415393us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     415408us     -> status=0x50 error=0x00
+t=     415465us #6 CMD 0xec IDENTIFY DEVICE             feat=0x05 cnt=128 lba=1 dev=0xa0 => executed by drive model
+t=     415477us INTRQ after CMD 0xec: status=0x58 error=0x00
+t=     415485us     -> status=0x58 error=0x00
+t=     418565us #7 CMD 0xc8 READ DMA                    feat=0x05 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     418718us REG ATA_CFG = 0x0000064c
+t=     418766us REG ATA_IRQ_MASK = 0x01 (write #1, last CMD 0xc8 READ DMA, pending ATA_IRQ=0x00)
+t=     912454us REG ATA_CFG = 0x00000640
+t=     912776us REG device control = 0x06 (nIEN=1 SRST=1)
+t=     912945us REG device control = 0x00 (nIEN=0 SRST=0)
+t=     913250us #8 CMD 0xc8 READ DMA                    feat=0x00 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     913266us REG ATA_CFG = 0x0000064c
+t=    1412153us REG ATA_CFG = 0x00000640
+t=    1412329us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    1412415us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    1412577us #9 CMD 0xc8 READ DMA                    feat=0x00 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=    1412639us REG ATA_CFG = 0x0000064c
+t=    1912132us REG ATA_CFG = 0x00000640
+t=    1912245us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    1912316us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    1912396us #10 CMD 0xc8 READ DMA                    feat=0x00 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=    1912479us REG ATA_CFG = 0x0000064c
+t=    2412267us REG ATA_CFG = 0x00000640
+t=    2412360us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    2412432us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    2413702us #11 CMD 0xc8 READ DMA                    feat=0x00 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=    2413775us REG ATA_CFG = 0x0000064c
+t=    2912110us REG ATA_CFG = 0x00000640
+t=    2912191us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    2912252us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    2912356us #12 CMD 0xc8 READ DMA                    feat=0x00 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=    2912421us REG ATA_CFG = 0x0000064c
+t=    3412318us REG ATA_CFG = 0x00000640
+t=    3412410us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    3412484us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    3412574us #13 CMD 0xc8 READ DMA                    feat=0x00 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=    3412630us REG ATA_CFG = 0x0000064c
+t=    3912203us REG ATA_CFG = 0x00000640
+t=    3912229us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    3912247us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    3912347us #14 CMD 0xc8 READ DMA                    feat=0x00 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=    3912364us REG ATA_CFG = 0x0000064c
+t=    4412389us REG ATA_CFG = 0x00000640
+t=    4412488us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    4412536us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    9423833us #15 CMD 0xe7 FLUSH CACHE                 feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=    9424004us     -> status=0xc0 error=0x00
+t=    9424054us INTRQ after CMD 0xe7: status=0x50 error=0x00
+t=    9424511us #16 CMD 0xe0 STANDBY IMMEDIATE           feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=    9424537us INTRQ after CMD 0xe0: status=0x40 error=0x00
+t=    9424551us     -> status=0x40 error=0x00

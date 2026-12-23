@@ -1,0 +1,5 @@
+194  HDA Temperature: 32,85 32 -/+: 0/0
+229  Unknown Attribute: 100,75 822231892 13614
+232  Unknown Attribute: 100,19 1146308427 12848
+233  Unknown Attribute: 100,71 3524674064 133
+241  Unknown Attribute: 100,0 989856000 120

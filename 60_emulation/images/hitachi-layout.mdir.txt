@@ -1,0 +1,43 @@
+ Volume in drive : is ROCKBOX    
+ Volume Serial Number is 1234-ABCD
+Directory for ::/.rockbox
+
+.            <DIR>     2026-12-22   3:20 
+..           <DIR>     2026-12-22   3:20 
+langs        <DIR>     2026-12-22   3:20 
+RESUME~1 NEW       124 2026-12-22   3:20  .resume.cfg.new
+ROCKBO~1 TXT       882 2026-12-22   3:20  rockbox-info.txt
+wps          <DIR>     2026-12-22   3:20 
+CODEPA~1     <DIR>     2026-12-22   3:20  codepages
+DATABA~1 TCD        28 2026-12-22   3:20  database_7.tcd
+DATABA~2 TCD        52 2026-12-22   3:20  database_0.tcd
+ROCKBO~1 IPO    745884 2026-12-22   3:20  rockbox.ipod
+config   cfg       955 2026-12-22   3:20 
+codecs       <DIR>     2026-12-22   3:20 
+RESUME~1 OLD       126 2026-12-22   3:20  .resume.cfg.old
+BACKDR~1     <DIR>     2026-12-22   3:20  backdrops
+DATABA~3 TCD        52 2026-12-22   3:20  database_12.tcd
+docs         <DIR>     2026-12-22   3:20 
+DATABA~4 TCD      1716 2026-12-22   3:20  database_8.tcd
+DATABA~5 TCD       612 2026-12-22   3:20  database_1.tcd
+TAGNAV~1 CON      5522 2026-12-22   3:20  tagnavi.config
+DATABA~6 TCD        36 2026-12-22   3:20  database_6.tcd
+rocks        <DIR>     2026-12-22   3:20 
+RESUME~1 CFG       126 2026-12-22   3:20  .resume.cfg
+DATABA~7 TCD       452 2026-12-22   3:20  database_5.tcd
+VIEWER~1 CON      2046 2026-12-22   3:20  viewers.config
+DATABA~8 TCD        76 2026-12-22   3:20  database_2.tcd
+PLAYLI~1           146 2026-12-22   3:20  .playlist_control
+PLAYER~1 TXT         8 2026-12-22   3:20  playername.txt
+fonts        <DIR>     2026-12-22   3:20 
+DATABA~1 IGN         0 2026-12-22   3:20  database.ignore
+DATABA~9 TCD      5496 2026-12-22   3:20  database_idx.tcd
+themes       <DIR>     2026-12-22   3:20 
+DATAB~10 TCD      1772 2026-12-22   3:20  database_3.tcd
+DATAB~11 TCD      3841 2026-12-22   3:20  database_4.tcd
+BOOKMA~1 IGN         0 2026-12-22   3:20  bookmark.ignore
+TALKCL~1 IGN         0 2026-12-22   3:20  talkclips.ignore
+icons        <DIR>     2026-12-22   3:20 
+       36 files             769 952 bytes
+                     39 753 089 024 bytes free
+

@@ -1,0 +1,148 @@
+== 00_qemu-default-identify
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=478 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== A1_iflash-id_iflash-img
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=476 cmd-lines=424 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== A2_iflash-id_iflash-img_strict
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=476 cmd-lines=424 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== A3_iflash-id_hitachi-img
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=471 cmd-lines=418 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== B1_hitachi-id_iflash-img
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=489 cmd-lines=432 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== C1_hitachi-id_hitachi-img
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=482 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== D1_C1+strict
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=482 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== E1_D1+busy1300ms
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=485 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== E2_D1+busy3000ms
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=485 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== E3_D1+busy6000ms
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=485 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== E4_D1+busy9500ms
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=485 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== E5_D1+busy12000ms
+shot-32s 320x240 lit=478 sha=40a8f3a48efed14a
+ata.log lines=11 cmd-lines=0 abort-lines=0
+irq: mask-write-lines=0 bit2-waits=0 irq-model-events=0
+== F1_D1+nolba48
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=482 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== G1_D1+smart
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=482 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== D1r_C1+strict_rebuilt-qemu
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=482 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== H1_D1+fault-every25
+ata.log lines=714 cmd-lines=615 abort-lines=0
+injected=21 error-irqs=21 srst=21
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== H2_D1+fault-every2
+ata.log lines=14524 cmd-lines=8703 abort-lines=0
+injected=2882 error-irqs=2882 srst=2882
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== H3_D1+fault-all
+ata.log lines=52 cmd-lines=24 abort-lines=0
+injected=4 error-irqs=4 srst=4
+irq: mask-write-lines=0 bit2-waits=0 irq-model-events=0
+== H4_D1+fault-first8
+ata.log lines=52 cmd-lines=24 abort-lines=0
+injected=4 error-irqs=4 srst=4
+irq: mask-write-lines=0 bit2-waits=0 irq-model-events=0
+== D1r2_C1+strict_qemu-with-model2
+shot-32s 320x240 lit=76800 sha=1e04384434b9f44f
+ata.log lines=482 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== I1_D1+mediaready900ms
+shot-32s 320x240 lit=76800 sha=780b0ca218b3fec1
+ata.log lines=484 cmd-lines=427 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== I2_D1+mediaready1318ms
+ata.log lines=488 cmd-lines=429 abort-lines=0
+injected=0 error-irqs=0 srst=1
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== I3_D1+mediaready2000ms
+ata.log lines=496 cmd-lines=433 abort-lines=0
+injected=0 error-irqs=0 srst=3
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== I4_D1+mediaready3000ms
+ata.log lines=52 cmd-lines=24 abort-lines=0
+injected=0 error-irqs=0 srst=4
+irq: mask-write-lines=0 bit2-waits=0 irq-model-events=0
+== D1r3_C1+strict_qemu-with-model3
+shot-32s 320x240 lit=76800 sha=780b0ca218b3fec1
+ata.log lines=482 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== J1_D1+busy3000ms-status0xff
+shot-32s 320x240 lit=76800 sha=780b0ca218b3fec1
+ata.log lines=487 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== J2_D1+busy9500ms-status0xff
+shot-32s 320x240 lit=76800 sha=780b0ca218b3fec1
+ata.log lines=487 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== J3_D1+busy12000ms-status0xff
+shot-32s 320x240 lit=478 sha=40a8f3a48efed14a
+ata.log lines=13 cmd-lines=0 abort-lines=0
+irq: mask-write-lines=0 bit2-waits=0 irq-model-events=0
+== J4_D1+busy3000ms-status0x81
+shot-32s 320x240 lit=76800 sha=780b0ca218b3fec1
+ata.log lines=487 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== K1_D1+irq-prefork-bit0only
+shot-32s 320x240 lit=76800 sha=780b0ca218b3fec1
+ata.log lines=482 cmd-lines=426 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== K2_D1+irq-bit2only-no-xferdone
+ata.log lines=76 cmd-lines=25 abort-lines=0
+injected=0 error-irqs=0 srst=8
+irq: mask-write-lines=1 bit2-waits=0 irq-model-events=0
+== K3_D1+irq-none
+ata.log lines=76 cmd-lines=25 abort-lines=0
+injected=0 error-irqs=0 srst=8
+irq: mask-write-lines=1 bit2-waits=0 irq-model-events=0
+== K4_D1+no-devirq-after-nondata
+shot-32s 320x240 lit=76800 sha=e3f9d357b09e0a80
+ata.log lines=488 cmd-lines=432 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=6
+== K5_D1+devirq-late8000ms
+shot-32s 320x240 lit=76800 sha=e3f9d357b09e0a80
+ata.log lines=861 cmd-lines=804 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=379
+== K6_A1+irq-prefork-bit0only
+shot-32s 320x240 lit=76800 sha=e3f9d357b09e0a80
+ata.log lines=476 cmd-lines=424 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=0
+== K7_J1+no-devirq-after-nondata
+shot-32s 320x240 lit=76800 sha=e3f9d357b09e0a80
+ata.log lines=493 cmd-lines=432 abort-lines=0
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=6
+== K8_I2+devirq-late8000ms
+ata.log lines=869 cmd-lines=809 abort-lines=0
+injected=0 error-irqs=0 srst=1
+irq: mask-write-lines=40 bit2-waits=0 irq-model-events=381

@@ -1,0 +1,20 @@
+== D1r_C1+strict_rebuilt-qemu
+shot-26s 320x240 lit=76800 sha=b1ce9a9bd71c5e29
+shot-32s 320x240 lit=76800 sha=1eff276ea3e7c5bb
+ata.log lines=441 cmd-lines=386 abort-lines=0
+== H1_D1+fault-every25
+shot-32s 320x240 lit=76800 sha=1eff276ea3e7c5bb
+ata.log lines=673 cmd-lines=575 abort-lines=0
+injected=21 error-irqs=21 srst=21
+== H2_D1+fault-every2
+shot-32s 320x240 lit=76800 sha=1eff276ea3e7c5bb
+ata.log lines=14483 cmd-lines=8663 abort-lines=0
+injected=2882 error-irqs=2882 srst=2882
+== H3_D1+fault-all
+shot-32s 320x240 lit=552 sha=bf9da4d8b262bbf8
+ata.log lines=51 cmd-lines=24 abort-lines=0
+injected=4 error-irqs=4 srst=4
+== H4_D1+fault-first8
+shot-32s 320x240 lit=552 sha=bf9da4d8b262bbf8
+ata.log lines=51 cmd-lines=24 abort-lines=0
+injected=4 error-irqs=4 srst=4

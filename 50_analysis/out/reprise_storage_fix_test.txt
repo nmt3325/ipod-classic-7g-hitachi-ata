@@ -1,0 +1,8 @@
+repriseos commit: 141d73af0214ff62f63ccfb330a406018dd15127
+== before patch (unmodified storage.c)
+10_hitachi/ata/identify_info.bin	model='Hitachi HTC368040H5CE00                 '	w0=0x045a w83=0x7408 w163=0x0000 w168=0x0000 w169=0x0000 w217=0x0000	rvx_storage_is_flash=1 (treated as FLASH adapter)
+20_iflash/ata/identify_info.bin	model='iFlash-Platform iPod Adapters           '	w0=0x045a w83=0x5004 w163=0x0012 w168=0x0000 w169=0x0000 w217=0x0000	rvx_storage_is_flash=1 (treated as FLASH adapter)
+== after patch
+RepriseOS fixture patching/tests/fixtures/storage.c (with Hitachi cases): all asserts passed
+10_hitachi/ata/identify_info.bin	model='Hitachi HTC368040H5CE00                 '	w0=0x045a w83=0x7408 w163=0x0000 w168=0x0000 w169=0x0000 w217=0x0000	rvx_storage_is_flash=0 (treated as HARD DISK)
+20_iflash/ata/identify_info.bin	model='iFlash-Platform iPod Adapters           '	w0=0x045a w83=0x5004 w163=0x0012 w168=0x0000 w169=0x0000 w217=0x0000	rvx_storage_is_flash=1 (treated as FLASH adapter)

@@ -1,0 +1,10 @@
+shot-04s 320x240 lit=22179 sha=c986ae141d0471f4
+shot-08s 320x240 lit=580 sha=193691d9a1950c3d
+shot-12s 320x240 lit=3843 sha=acd92c84b50c866f
+shot-16s 320x240 lit=3843 sha=acd92c84b50c866f
+shot-20s 320x240 lit=3843 sha=acd92c84b50c866f
+shot-26s 320x240 lit=3843 sha=acd92c84b50c866f
+shot-32s 320x240 lit=3843 sha=acd92c84b50c866f
+ata.log lines=76 cmd-lines=25 abort-lines=0
+injected=0 error-irqs=0 srst=8
+irq: mask-write-lines=1 bit2-waits=0 irq-model-events=0

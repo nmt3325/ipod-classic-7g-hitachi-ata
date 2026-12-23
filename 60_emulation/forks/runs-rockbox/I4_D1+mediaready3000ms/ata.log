@@ -1,0 +1,52 @@
+t=          0us PROFILE identify=/home/denken/ipod7g-hitachi-investigation/10_hitachi/ata/identify_info.bin smart=(qemu default) strict=1 no_lba48=0 busy_ms=0 image_sectors=78140160
+t=          0us PROFILE irq model: ATA_IRQ bits per INTRQ=0x05 (fork default 0x05, pre-fork 0x01) devirq_nondata=1 devirq_delay_ms=0
+t=          0us PROFILE spin-up model 2: media R/W held with BSY until t=3000000us (ASSUMPTION, not a measured property)
+t=          0us PROFILE id: w47=0x8010 w49=0x0f00 w53=0x0007 w60-61=78140160 w63=0x0007 w64=0x0003 w82=0x7069 w83=0x7408 w84=0x6002 w85=0x7069 w86=0x3408 w88=0x0407 w93=0x0000 w100-103=78140160 w106=0x0000 w255=0xd6a5
+t=      36472us REG ATA_CFG = 0x00000001
+t=      54786us REG ATA_CFG = 0x00000000
+t=      74621us REG ATA_SWRST = 0x00000001
+t=      94626us REG ATA_SWRST = 0x00000000
+t=     414764us REG ATA_PIO_TIME = 0x000191f7
+t=     414920us REG ATA_CFG = 0x00000040
+t=     415536us #1 CMD 0xec IDENTIFY DEVICE             feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=     415564us INTRQ after CMD 0xec: status=0x58 error=0x00
+t=     415601us     -> status=0x58 error=0x00
+t=     416846us REG ATA_PIO_TIME = 0x00002072
+t=     417079us REG ATA_UDMA_TIME = 0x02030a52
+t=     417446us #2 CMD 0xef SET FEATURES                feat=0x03 cnt=66 lba=1 dev=0xa0 [transfer mode UDMA2] => executed by drive model
+t=     417467us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     417479us     -> status=0x50 error=0x00
+t=     417607us #3 CMD 0xef SET FEATURES                feat=0x02 cnt=256 lba=1 dev=0xa0 [sub 0x02 value 0x00] => executed by drive model
+t=     417624us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     417631us     -> status=0x50 error=0x00
+t=     417718us #4 CMD 0xef SET FEATURES                feat=0xaa cnt=256 lba=1 dev=0xa0 [sub 0xaa value 0x00] => executed by drive model
+t=     417729us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     417735us     -> status=0x50 error=0x00
+t=     417789us #5 CMD 0xef SET FEATURES                feat=0x05 cnt=128 lba=1 dev=0xa0 [sub 0x05 value 0x80] => executed by drive model
+t=     417804us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     417811us     -> status=0x50 error=0x00
+t=     417858us #6 CMD 0xec IDENTIFY DEVICE             feat=0x05 cnt=128 lba=1 dev=0xa0 => executed by drive model
+t=     417868us INTRQ after CMD 0xec: status=0x58 error=0x00
+t=     417883us     -> status=0x58 error=0x00
+t=     420515us HOLD CMD 0xc8 READ DMA: media not ready (spin-up model 2), BSY until t=3000000us
+t=     920620us REG device control = 0x06 (nIEN=1 SRST=1)
+t=     920647us HOLD-CANCEL CMD 0xc8 READ DMA after 500131 us: device-control SRST (media not ready yet)
+t=     920679us REG device control = 0x00 (nIEN=0 SRST=0)
+t=     920739us HOLD CMD 0xc8 READ DMA: media not ready (spin-up model 2), BSY until t=3000000us
+t=    1420770us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    1420793us HOLD-CANCEL CMD 0xc8 READ DMA after 500053 us: device-control SRST (media not ready yet)
+t=    1420825us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    1420848us HOLD CMD 0xc8 READ DMA: media not ready (spin-up model 2), BSY until t=3000000us
+t=    1920865us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    1920883us HOLD-CANCEL CMD 0xc8 READ DMA after 500035 us: device-control SRST (media not ready yet)
+t=    1920900us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    1920937us HOLD CMD 0xc8 READ DMA: media not ready (spin-up model 2), BSY until t=3000000us
+t=    2420943us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    2420962us HOLD-CANCEL CMD 0xc8 READ DMA after 500025 us: device-control SRST (media not ready yet)
+t=    2420985us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    9415386us #7 CMD 0xe7 FLUSH CACHE                 feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=    9415765us     -> status=0xc0 error=0x00
+t=    9415954us INTRQ after CMD 0xe7: status=0x50 error=0x00
+t=    9416221us #8 CMD 0xe0 STANDBY IMMEDIATE           feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=    9416247us INTRQ after CMD 0xe0: status=0x40 error=0x00
+t=    9416259us     -> status=0x40 error=0x00

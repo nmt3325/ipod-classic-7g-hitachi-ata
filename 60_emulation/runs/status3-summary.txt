@@ -1,0 +1,20 @@
+== D1r3_C1+strict_qemu-with-model3
+shot-26s 320x240 lit=76800 sha=51b5e5035b8b58df
+shot-32s 320x240 lit=76800 sha=2059fb082edbfaf6
+ata.log lines=441 cmd-lines=386 abort-lines=0
+== J1_D1+busy3000ms-status0xff
+shot-26s 320x240 lit=76800 sha=51b5e5035b8b58df
+shot-32s 320x240 lit=76800 sha=2059fb082edbfaf6
+ata.log lines=446 cmd-lines=386 abort-lines=0
+== J2_D1+busy9500ms-status0xff
+shot-26s 320x240 lit=76800 sha=51b5e5035b8b58df
+shot-32s 320x240 lit=76800 sha=2059fb082edbfaf6
+ata.log lines=446 cmd-lines=386 abort-lines=0
+== J3_D1+busy12000ms-status0xff
+shot-26s 320x240 lit=478 sha=40a8f3a48efed14a
+shot-32s 320x240 lit=478 sha=40a8f3a48efed14a
+ata.log lines=12 cmd-lines=0 abort-lines=0
+== J4_D1+busy3000ms-status0x81
+shot-26s 320x240 lit=76800 sha=51b5e5035b8b58df
+shot-32s 320x240 lit=76800 sha=2059fb082edbfaf6
+ata.log lines=446 cmd-lines=386 abort-lines=0

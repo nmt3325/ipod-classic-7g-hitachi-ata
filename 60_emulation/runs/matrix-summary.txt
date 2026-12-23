@@ -1,0 +1,42 @@
+== 00_qemu-default-identify
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=437 cmd-lines=386 abort-lines=0
+== A1_iflash-id_iflash-img
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=435 cmd-lines=384 abort-lines=0
+== A2_iflash-id_iflash-img_strict
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=435 cmd-lines=384 abort-lines=0
+== A3_iflash-id_hitachi-img
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=430 cmd-lines=378 abort-lines=0
+== B1_hitachi-id_iflash-img
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=448 cmd-lines=392 abort-lines=0
+== C1_hitachi-id_hitachi-img
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=441 cmd-lines=386 abort-lines=0
+== D1_C1+strict
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=441 cmd-lines=386 abort-lines=0
+== E1_D1+busy1300ms
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=444 cmd-lines=386 abort-lines=0
+== E2_D1+busy3000ms
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=444 cmd-lines=386 abort-lines=0
+== E3_D1+busy6000ms
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=444 cmd-lines=386 abort-lines=0
+== E4_D1+busy9500ms
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=444 cmd-lines=386 abort-lines=0
+== E5_D1+busy12000ms
+shot-32s 320x240 lit=478 sha=40a8f3a48efed14a
+ata.log lines=10 cmd-lines=0 abort-lines=0
+== F1_D1+nolba48
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=441 cmd-lines=386 abort-lines=0
+== G1_D1+smart
+shot-32s 320x240 lit=76800 sha=34b249aa1b511041
+ata.log lines=441 cmd-lines=386 abort-lines=0

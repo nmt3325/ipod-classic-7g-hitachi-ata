@@ -1,0 +1,74 @@
+== 00_qemu-default-identify
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== A1_iflash-id_iflash-img
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== A2_iflash-id_iflash-img_strict
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== A3_iflash-id_hitachi-img
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== B1_hitachi-id_iflash-img
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== C1_hitachi-id_hitachi-img
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== D1_C1+strict
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== E1_D1+busy1300ms
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== E2_D1+busy3000ms
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== E3_D1+busy6000ms
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== E4_D1+busy9500ms
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== E5_D1+busy12000ms
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== F1_D1+nolba48
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== G1_D1+smart
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== D1r_C1+strict_rebuilt-qemu
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== H1_D1+fault-every25
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== H2_D1+fault-every2
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== H3_D1+fault-all
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== H4_D1+fault-first8
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== D1r2_C1+strict_qemu-with-model2
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== I1_D1+mediaready900ms
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== I2_D1+mediaready1318ms
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== I3_D1+mediaready2000ms
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== I4_D1+mediaready3000ms
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== D1r3_C1+strict_qemu-with-model3
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== J1_D1+busy3000ms-status0xff
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== J2_D1+busy9500ms-status0xff
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== J3_D1+busy12000ms-status0xff
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== J4_D1+busy3000ms-status0x81
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== K1_D1+irq-prefork-bit0only
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== K2_D1+irq-bit2only-no-xferdone
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== K3_D1+irq-none
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== K4_D1+no-devirq-after-nondata
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== K5_D1+devirq-late8000ms
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== K6_A1+irq-prefork-bit0only
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== K7_J1+no-devirq-after-nondata
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin
+== K8_I2+devirq-late8000ms
+SKIPPED: missing input /home/denken/ipod7g-hitachi-investigation/60_emulation/forks/inputs/stock204/osos-body.bin

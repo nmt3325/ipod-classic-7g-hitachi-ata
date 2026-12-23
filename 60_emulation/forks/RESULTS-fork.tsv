@@ -1,0 +1,38 @@
+os	case	env	IDENTIFY	SET FEATURES	READ DMA	WRITE DMA	other	ABORT	injected	SRST	held	first R/W [ms]	last cmd [ms]	IRQ_MASK values	bit-2 waits	IRQ-model events	final screen	sha
+rockbox	00_qemu-default-identify	(QEMU defaults)	2	2	360	16	1	0	0	0	0	414.4	6909.6	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	A1_iflash-id_iflash-img	IDENTIFY=identify_info.bin, SMART=smart_data.bin	2	1	360	16	1	0	0	0	0	418.1	6913.1	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	A2_iflash-id_iflash-img_strict	IDENTIFY=identify_info.bin, SMART=smart_data.bin, ATA_STRICT=1	2	1	360	16	1	0	0	0	0	417.9	6912.4	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	A3_iflash-id_hitachi-img	IDENTIFY=identify_info.bin, SMART=smart_data.bin	2	1	354	16	1	0	0	0	0	416.3	6911.0	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	B1_hitachi-id_iflash-img	IDENTIFY=identify_info.bin	2	4	360	16	2	0	0	0	0	417.2	6912.8	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	C1_hitachi-id_hitachi-img	IDENTIFY=identify_info.bin	2	4	354	16	2	0	0	0	0	420.0	6916.0	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	D1_C1+strict	IDENTIFY=identify_info.bin, ATA_STRICT=1	2	4	354	16	2	0	0	0	0	421.8	6916.3	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	D1r2_C1+strict_qemu-with-model2	IDENTIFY=identify_info.bin, ATA_STRICT=1	2	4	354	16	2	0	0	0	0	420.0	6915.3	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	D1r3_C1+strict_qemu-with-model3	IDENTIFY=identify_info.bin, ATA_STRICT=1	2	4	354	16	2	0	0	0	0	420.4	6913.8	0x00 0x01	0	0	Rockbox main menu (user theme)	780b0ca218b3fec1
+rockbox	D1r_C1+strict_rebuilt-qemu	IDENTIFY=identify_info.bin, ATA_STRICT=1	2	4	354	16	2	0	0	0	0	417.2	6912.8	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	E1_D1+busy1300ms	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_BUSY_MS=1300	2	4	354	16	2	0	0	0	0	1394.6	7955.0	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	E2_D1+busy3000ms	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_BUSY_MS=3000	2	4	354	16	2	0	0	0	0	3094.5	9595.0	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	E3_D1+busy6000ms	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_BUSY_MS=6000	2	4	354	16	2	0	0	0	0	6091.3	12591.8	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	E4_D1+busy9500ms	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_BUSY_MS=9500	2	4	354	16	2	0	0	0	0	9593.0	16153.9	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	E5_D1+busy12000ms	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_BUSY_MS=12000	0	0	0	0	0	0	0	0	0	-	-	-	0	0	'ATA error: -2147483645' / 'Press button to debug'	40a8f3a48efed14a
+rockbox	F1_D1+nolba48	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_NO_LBA48=1	2	4	354	16	2	0	0	0	0	416.2	6913.0	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	G1_D1+smart	IDENTIFY=identify_info.bin, ATA_STRICT=1, SMART=smart_data.bin	2	4	354	16	2	0	0	0	0	413.6	6911.6	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	H1_D1+fault-every25	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_FAIL_RW_EVERY=25	2	4	506	32	2	0	21	21	0	417.3	6913.1	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	H2_D1+fault-every2	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_FAIL_RW_EVERY=2	2	4	5509	256	2	0	2882	2882	0	419.1	6914.9	0x00 0x01	0	0	Rockbox main menu (user theme)	1e04384434b9f44f
+rockbox	H3_D1+fault-all	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_FAIL_RW_EVERY=1	2	4	4	0	2	0	4	4	0	415.9	7420.7	-	0	0	'No partition found (0). Insert USB cable and fix it.'	bf9da4d8b262bbf8
+rockbox	H4_D1+fault-first8	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_FAIL_RW_FIRST=8	2	4	4	0	2	0	4	4	0	416.4	7415.4	-	0	0	'No partition found (0). Insert USB cable and fix it.'	bf9da4d8b262bbf8
+rockbox	I1_D1+mediaready900ms	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_MEDIA_READY_MS=900	2	4	354	16	2	0	0	0	1	418.1	7414.5	0x00 0x01	0	0	Rockbox main menu (user theme)	780b0ca218b3fec1
+rockbox	I2_D1+mediaready1318ms	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_MEDIA_READY_MS=1318	2	4	354	16	2	0	0	1	2	418.6	7453.5	0x00 0x01	0	0	Rockbox main menu (user theme)	780b0ca218b3fec1
+rockbox	I3_D1+mediaready2000ms	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_MEDIA_READY_MS=2000	2	4	354	16	2	0	0	3	4	414.9	8458.7	0x00 0x01	0	0	Rockbox main menu (user theme)	780b0ca218b3fec1
+rockbox	I4_D1+mediaready3000ms	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_MEDIA_READY_MS=3000	2	4	0	0	2	0	0	4	4	420.5	9416.2	-	0	0	'No partition found (0). Insert USB cable and fix it.'	bf9da4d8b262bbf8
+rockbox	J1_D1+busy3000ms-status0xff	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_BUSY_MS=3000, ATA_BUSY_STATUS=0xff	2	4	354	16	2	0	0	0	0	3091.1	9591.4	0x00 0x01	0	0	Rockbox main menu (user theme)	780b0ca218b3fec1
+rockbox	J2_D1+busy9500ms-status0xff	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_BUSY_MS=9500, ATA_BUSY_STATUS=0xff	2	4	354	16	2	0	0	0	0	9593.9	16095.0	0x00 0x01	0	0	Rockbox main menu (user theme)	780b0ca218b3fec1
+rockbox	J3_D1+busy12000ms-status0xff	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_BUSY_MS=12000, ATA_BUSY_STATUS=0xff	0	0	0	0	0	0	0	0	0	-	-	-	0	0	'ATA error: -2147483645' / 'Press button to debug'	40a8f3a48efed14a
+rockbox	J4_D1+busy3000ms-status0x81	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_BUSY_MS=3000, ATA_BUSY_STATUS=0x81	2	4	354	16	2	0	0	0	0	3094.8	9624.1	0x00 0x01	0	0	Rockbox main menu (user theme)	780b0ca218b3fec1
+rockbox	K1_D1+irq-prefork-bit0only	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_IRQ_BITS=0x01	2	4	354	16	2	0	0	0	0	418.1	6914.9	0x00 0x01	0	0	Rockbox main menu (user theme)	780b0ca218b3fec1
+rockbox	K2_D1+irq-bit2only-no-xferdone	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_IRQ_BITS=0x04	2	4	8	0	2	0	0	8	0	419.8	9415.9	0x01	0	0	Rockbox menu, built-in font, after 'Installation incomplete' (disk never read)	acd92c84b50c866f
+rockbox	K3_D1+irq-none	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_IRQ_BITS=0x00	2	4	8	0	2	0	0	8	0	418.6	9424.5	0x01	0	0	Rockbox menu, built-in font, after 'Installation incomplete' (disk never read)	acd92c84b50c866f
+rockbox	K4_D1+no-devirq-after-nondata	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_DEVIRQ_NONDATA=0	2	4	354	16	2	0	0	0	0	417.4	6915.4	0x00 0x01	0	6	Rockbox main menu (user theme)	e3f9d357b09e0a80
+rockbox	K5_D1+devirq-late8000ms	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_DEVIRQ_DELAY_MS=8000	2	4	354	16	2	0	0	0	0	419.5	6914.6	0x00 0x01	0	379	Rockbox main menu (user theme)	e3f9d357b09e0a80
+rockbox	K6_A1+irq-prefork-bit0only	IDENTIFY=identify_info.bin, SMART=smart_data.bin, ATA_IRQ_BITS=0x01	2	1	360	16	1	0	0	0	0	419.5	6915.0	0x00 0x01	0	0	Rockbox main menu (user theme)	e3f9d357b09e0a80
+rockbox	K7_J1+no-devirq-after-nondata	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_BUSY_MS=3000, ATA_BUSY_STATUS=0xff, ATA_DEVIRQ_NONDATA=0	2	4	354	16	2	0	0	0	0	3095.0	9595.8	0x00 0x01	0	6	Rockbox main menu (user theme)	e3f9d357b09e0a80
+rockbox	K8_I2+devirq-late8000ms	IDENTIFY=identify_info.bin, ATA_STRICT=1, ATA_MEDIA_READY_MS=1318, ATA_DEVIRQ_DELAY_MS=8000	2	4	354	16	2	0	0	1	2	421.5	7417.1	0x00 0x01	0	381	Rockbox main menu (user theme)	e3f9d357b09e0a80

@@ -1,0 +1,45 @@
+diff -ru a/patching/tests/fixtures/storage.c b/patching/tests/fixtures/storage.c
+--- a/patching/tests/fixtures/storage.c
++++ b/patching/tests/fixtures/storage.c
+@@ -45,6 +45,11 @@
+     assert(!rvx_storage_is_flash(identify));
+     set_model(identify, "HS12YHA");
+     assert(!rvx_storage_is_flash(identify));
++    /* Hitachi Travelstar replacements report no rotation rate. */
++    set_model(identify, "Hitachi HTC368040H5CE00");
++    assert(!rvx_storage_is_flash(identify));
++    set_model(identify, "HTC368040H5CE00");
++    assert(!rvx_storage_is_flash(identify));
+ 
+     /* The flash markers. */
+     set_model(identify, "SD CARD");
+diff -ru a/payload/rvx/storage.c b/payload/rvx/storage.c
+--- a/payload/rvx/storage.c
++++ b/payload/rvx/storage.c
+@@ -44,10 +44,14 @@
+ }
+ 
+ /* Toshiba (MK1634GAL) and Samsung (HS12YHA) 1.8" drives, the only hard disks
+- * Apple fitted to these iPods, optionally after the vendor name. */
++ * Apple fitted to these iPods, optionally after the vendor name, and Hitachi
++ * Travelstar drives (HTC368040H5CE00 and similar) fitted as replacements.
++ * These report no rotation rate (word 217 = 0) and no flash marker. */
+ static int hard_disk_model(const char *model)
+ {
+-    if (contains(model, "TOSHIBA") || contains(model, "SAMSUNG"))
++    if (contains(model, "TOSHIBA") || contains(model, "SAMSUNG") ||
++        contains(model, "Hitachi") || contains(model, "HITACHI") ||
++        contains(model, "HGST"))
+         return 1;
+     for (const char *p = model; *p; p++) {
+         int word_start = p == model || p[-1] == ' ';
+@@ -55,6 +59,9 @@
+             ((p[0] == 'M' && p[1] == 'K') || (p[0] == 'H' && p[1] == 'S')) &&
+             p[2] >= '0' && p[2] <= '9')
+             return 1;
++        if (word_start && p[0] == 'H' && p[1] == 'T' &&
++            (p[2] == 'C' || p[2] == 'S') && p[3] >= '0' && p[3] <= '9')
++            return 1;
+     }
+     return 0;
+ }

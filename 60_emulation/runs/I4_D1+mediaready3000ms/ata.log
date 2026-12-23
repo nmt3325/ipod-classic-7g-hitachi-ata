@@ -1,0 +1,51 @@
+t=          0us PROFILE identify=/home/denken/ipod7g-hitachi-investigation/10_hitachi/ata/identify_info.bin smart=(qemu default) strict=1 no_lba48=0 busy_ms=0 image_sectors=78140160
+t=          0us PROFILE spin-up model 2: media R/W held with BSY until t=3000000us (ASSUMPTION, not a measured property)
+t=          0us PROFILE id: w47=0x8010 w49=0x0f00 w53=0x0007 w60-61=78140160 w63=0x0007 w64=0x0003 w82=0x7069 w83=0x7408 w84=0x6002 w85=0x7069 w86=0x3408 w88=0x0407 w93=0x0000 w100-103=78140160 w106=0x0000 w255=0xd6a5
+t=      35039us REG ATA_CFG = 0x00000001
+t=      55298us REG ATA_CFG = 0x00000000
+t=      75291us REG ATA_SWRST = 0x00000001
+t=      95231us REG ATA_SWRST = 0x00000000
+t=     415320us REG ATA_PIO_TIME = 0x000191f7
+t=     415508us REG ATA_CFG = 0x00000040
+t=     416124us #1 CMD 0xec IDENTIFY DEVICE             feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=     416150us INTRQ after CMD 0xec: status=0x58 error=0x00
+t=     416164us     -> status=0x58 error=0x00
+t=     417383us REG ATA_PIO_TIME = 0x00002072
+t=     417645us REG ATA_UDMA_TIME = 0x02030a52
+t=     418071us #2 CMD 0xef SET FEATURES                feat=0x03 cnt=66 lba=1 dev=0xa0 [transfer mode UDMA2] => executed by drive model
+t=     418095us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     418108us     -> status=0x50 error=0x00
+t=     418274us #3 CMD 0xef SET FEATURES                feat=0x02 cnt=256 lba=1 dev=0xa0 [sub 0x02 value 0x00] => executed by drive model
+t=     418292us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     418304us     -> status=0x50 error=0x00
+t=     418414us #4 CMD 0xef SET FEATURES                feat=0xaa cnt=256 lba=1 dev=0xa0 [sub 0xaa value 0x00] => executed by drive model
+t=     418430us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     418442us     -> status=0x50 error=0x00
+t=     418533us #5 CMD 0xef SET FEATURES                feat=0x05 cnt=128 lba=1 dev=0xa0 [sub 0x05 value 0x80] => executed by drive model
+t=     418549us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     418561us     -> status=0x50 error=0x00
+t=     418659us #6 CMD 0xec IDENTIFY DEVICE             feat=0x05 cnt=128 lba=1 dev=0xa0 => executed by drive model
+t=     418676us INTRQ after CMD 0xec: status=0x58 error=0x00
+t=     418687us     -> status=0x58 error=0x00
+t=     421308us HOLD CMD 0xc8 READ DMA: media not ready (spin-up model 2), BSY until t=3000000us
+t=     921403us REG device control = 0x06 (nIEN=1 SRST=1)
+t=     921451us HOLD-CANCEL CMD 0xc8 READ DMA after 500143 us: device-control SRST (media not ready yet)
+t=     921497us REG device control = 0x00 (nIEN=0 SRST=0)
+t=     921571us HOLD CMD 0xc8 READ DMA: media not ready (spin-up model 2), BSY until t=3000000us
+t=    1421604us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    1421648us HOLD-CANCEL CMD 0xc8 READ DMA after 500076 us: device-control SRST (media not ready yet)
+t=    1421679us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    1421729us HOLD CMD 0xc8 READ DMA: media not ready (spin-up model 2), BSY until t=3000000us
+t=    1921737us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    1921778us HOLD-CANCEL CMD 0xc8 READ DMA after 500048 us: device-control SRST (media not ready yet)
+t=    1921796us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    1921836us HOLD CMD 0xc8 READ DMA: media not ready (spin-up model 2), BSY until t=3000000us
+t=    2421843us REG device control = 0x06 (nIEN=1 SRST=1)
+t=    2421867us HOLD-CANCEL CMD 0xc8 READ DMA after 500030 us: device-control SRST (media not ready yet)
+t=    2421892us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    9415465us #7 CMD 0xe7 FLUSH CACHE                 feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=    9415537us     -> status=0xc0 error=0x00
+t=    9415554us INTRQ after CMD 0xe7: status=0x50 error=0x00
+t=    9416005us #8 CMD 0xe0 STANDBY IMMEDIATE           feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=    9416067us INTRQ after CMD 0xe0: status=0x40 error=0x00
+t=    9416081us     -> status=0x40 error=0x00

@@ -1,0 +1,11 @@
+t=          0us PROFILE identify=/home/denken/ipod7g-hitachi-investigation/10_hitachi/ata/identify_info.bin smart=(qemu default) strict=1 no_lba48=0 busy_ms=12000 image_sectors=78140160
+t=          0us PROFILE irq model: ATA_IRQ bits per INTRQ=0x05 (fork default 0x05, pre-fork 0x01) devirq_nondata=1 devirq_delay_ms=0
+t=          0us PROFILE id: w47=0x8010 w49=0x0f00 w53=0x0007 w60-61=78140160 w63=0x0007 w64=0x0003 w82=0x7069 w83=0x7408 w84=0x6002 w85=0x7069 w86=0x3408 w88=0x0407 w93=0x0000 w100-103=78140160 w106=0x0000 w255=0xd6a5
+t=          0us BSY asserted for 12000 ms (machine reset)
+t=      37405us REG ATA_CFG = 0x00000001
+t=      54372us REG ATA_CFG = 0x00000000
+t=      74245us REG ATA_SWRST = 0x00000001
+t=      94356us REG ATA_SWRST = 0x00000000
+t=      94414us BSY asserted for 12000 ms (ATA_SWRST released)
+t=     414436us REG ATA_PIO_TIME = 0x000191f7
+t=     414580us REG ATA_CFG = 0x00000040

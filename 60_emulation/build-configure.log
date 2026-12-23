@@ -1,0 +1,556 @@
+python determined to be '/usr/bin/python3'
+python version: Python 3.12.3
+mkvenv: Creating non-isolated virtual environment at 'pyvenv'
+mkvenv: checking for meson>=0.63.0
+mkvenv: installing meson==1.2.3
+mkvenv: checking for sphinx>=1.6
+mkvenv: checking for sphinx_rtd_theme>=0.5
+
+'sphinx==5.3.0' not found:
+ • Python package 'sphinx' was not found nor installed.
+ • mkvenv was configured to operate offline and did not check PyPI.
+
+
+Sphinx not found/usable, disabling docs.
+The Meson build system
+Version: 1.2.3
+Source dir: /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src
+Build dir: /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build
+Build type: native build
+Project name: qemu
+Project version: 8.2.0
+C compiler for the host machine: /usr/bin/clang -m64 -mcx16 (clang 18.1.3 "Ubuntu clang version 18.1.3 (1ubuntu1)")
+C linker for the host machine: /usr/bin/clang -m64 -mcx16 ld.bfd 2.42
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Program scripts/symlink-install-tree.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/symlink-install-tree.py)
+Program sh found: YES (/usr/bin/sh)
+Program python3 found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3)
+Program bzip2 found: YES (/usr/bin/bzip2)
+Program iasl found: NO
+Compiler for C supports link arguments -Wl,-z,relro: YES 
+Compiler for C supports link arguments -Wl,-z,now: YES 
+Compiler for C supports link arguments -Wl,--warn-common: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wold-style-declaration: NO 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wtype-limits: YES 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Wformat-y2k: YES 
+Compiler for C supports arguments -Winit-self: YES 
+Compiler for C supports arguments -Wignored-qualifiers: YES 
+Compiler for C supports arguments -Wempty-body: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wendif-labels: YES 
+Compiler for C supports arguments -Wexpansion-to-defined: YES 
+Compiler for C supports arguments -Wimplicit-fallthrough=2: NO 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wno-initializer-overrides: YES 
+Compiler for C supports arguments -Wno-missing-include-dirs: YES 
+Compiler for C supports arguments -Wno-shift-negative-value: YES 
+Compiler for C supports arguments -Wno-string-plus-int: YES 
+Compiler for C supports arguments -Wno-typedef-redefinition: YES 
+Compiler for C supports arguments -Wno-tautological-type-limit-compare: YES 
+Compiler for C supports arguments -Wno-psabi: YES 
+Compiler for C supports arguments -Wno-gnu-variable-sized-type-not-at-end: YES 
+Compiler for C supports arguments -Wshadow=local: NO 
+Compiler for C supports arguments -Wthread-safety: YES 
+Program cgcc found: NO
+Library m found: YES
+Run-time dependency threads found: YES
+Library util found: YES
+Run-time dependency appleframeworks found: NO (tried framework)
+Found pkg-config: /usr/bin/pkg-config (1.8.1)
+Run-time dependency glib-2.0 found: YES 2.80.0
+Run-time dependency gmodule-no-export-2.0 found: YES 2.80.0
+Run-time dependency gio-2.0 found: YES 2.80.0
+Program /usr/bin/gdbus-codegen found: YES (/usr/bin/gdbus-codegen)
+Run-time dependency gio-unix-2.0 found: YES 2.80.0
+Program scripts/xml-preprocess.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/xml-preprocess.py)
+Run-time dependency pixman-1 found: YES 0.42.2
+Run-time dependency zlib found: YES 1.3
+Has header "libaio.h" : NO 
+Run-time dependency liburing found: NO (tried pkgconfig)
+Run-time dependency libnfs found: NO (tried pkgconfig)
+Dependency appleframeworks (modules: Cocoa, CoreVideo) skipped: feature cocoa disabled
+Run-time dependency appleframeworks found: NO (tried framework)
+Run-time dependency libseccomp found: NO (tried pkgconfig)
+Has header "cap-ng.h" : NO 
+Run-time dependency xkbcommon found: YES 1.6.0
+Dependency slirp skipped: feature slirp disabled
+Has header "libvdeplug.h" : NO 
+Run-time dependency libpulse found: YES 16.1
+Run-time dependency alsa found: YES 1.2.11
+Run-time dependency jack found: NO (tried pkgconfig)
+Run-time dependency libpipewire-0.3 found: NO (tried pkgconfig)
+Run-time dependency sndio found: YES 1.9.0
+Run-time dependency spice-protocol found: NO (tried pkgconfig)
+Run-time dependency spice-server found: NO (tried pkgconfig)
+Library rt found: YES
+Run-time dependency libiscsi found: NO (tried pkgconfig)
+Run-time dependency libzstd found: NO (tried pkgconfig)
+Run-time dependency virglrenderer found: NO (tried pkgconfig)
+Run-time dependency rutabaga_gfx_ffi found: NO (tried pkgconfig)
+Run-time dependency blkio found: NO (tried pkgconfig)
+Run-time dependency libcurl found: YES 8.5.0
+Run-time dependency libudev found: YES 255
+Library mpathpersist found: NO
+Run-time dependency ncursesw found: YES 6.4.20240113
+Has header "brlapi.h" : NO 
+Run-time dependency sdl2 found: YES 2.30.0
+Run-time dependency sdl2_image found: NO (tried pkgconfig)
+Library rados found: NO
+Has header "rbd/librbd.h" : NO 
+Run-time dependency glusterfs-api found: NO (tried pkgconfig)
+Run-time dependency libssh found: NO (tried pkgconfig)
+Has header "bzlib.h" : NO 
+Has header "lzfse.h" : NO 
+Has header "sys/soundcard.h" : YES 
+Run-time dependency epoxy found: NO (tried pkgconfig)
+Has header "epoxy/egl.h" with dependency epoxy: NO 
+Run-time dependency gnutls found: NO (tried pkgconfig)
+Run-time dependency gnutls found: NO (tried pkgconfig)
+libgcrypt-config found: NO need ['>=1.8']
+Run-time dependency libgcrypt found: NO (tried config-tool)
+Run-time dependency nettle found: NO (tried pkgconfig)
+Run-time dependency gmp found: NO (tried pkgconfig)
+Run-time dependency gtk+-3.0 found: NO (tried pkgconfig)
+Run-time dependency libpng found: NO (tried pkgconfig)
+Run-time dependency libjpeg found: NO (tried pkgconfig)
+Has header "sasl/sasl.h" : NO 
+Has header "security/pam_appl.h" : NO 
+Has header "snappy-c.h" : NO 
+Has header "lzo/lzo1x.h" : NO 
+Has header "numa.h" : NO 
+Library ibumad found: NO
+Has header "rdma/rdma_cma.h" : NO 
+Library ibverbs found: NO
+Run-time dependency xencontrol found: NO (tried pkgconfig)
+Library xenstore found: NO
+Library xenctrl found: NO
+Library xendevicemodel found: NO
+Library xenforeignmemory found: NO
+Library xengnttab found: NO
+Library xenevtchn found: NO
+Library xentoolcore found: NO
+Run-time dependency libcacard found: NO (tried pkgconfig)
+Run-time dependency u2f-emu found: NO (tried pkgconfig)
+Run-time dependency canokey-qemu found: NO (tried pkgconfig)
+Run-time dependency libusbredirparser-0.5 found: NO (tried pkgconfig)
+Run-time dependency libusb-1.0 found: NO (tried pkgconfig)
+Run-time dependency libpmem found: NO (tried pkgconfig)
+Run-time dependency libdaxctl found: NO (tried pkgconfig)
+Run-time dependency libkeyutils found: NO (tried pkgconfig)
+Checking for function "gettid" : YES 
+Run-time dependency libselinux found: YES 3.5
+Checking for function "malloc_trim" : YES 
+Header "sys/stat.h" has symbol "STATX_BASIC_STATS" : YES 
+Header "sys/stat.h" has symbol "STATX_MNT_ID" : YES 
+Run-time dependency fuse3 found: NO (tried pkgconfig)
+Run-time dependency libbpf found: NO (tried pkgconfig)
+Run-time dependency libxdp found: NO (tried pkgconfig)
+Run-time dependency libdw found: NO (tried pkgconfig)
+Has header "sys/epoll.h" : YES 
+Has header "linux/magic.h" : YES 
+Has header "valgrind/valgrind.h" : NO 
+Has header "linux/btrfs.h" : YES 
+Has header "libdrm/drm.h" : YES 
+Has header "pty.h" : YES 
+Has header "sys/disk.h" : NO 
+Has header "sys/ioccom.h" : NO 
+Has header "sys/kcov.h" : NO 
+Checking for function "close_range" : YES 
+Checking for function "accept4" : YES 
+Checking for function "clock_adjtime" : YES 
+Checking for function "dup3" : YES 
+Checking for function "fallocate" : YES 
+Checking for function "posix_fallocate" : YES 
+Checking for function "getcpu" : YES 
+Checking for function "sched_getcpu" : NO 
+Checking for function "posix_memalign" : YES 
+Checking for function "_aligned_malloc" : NO 
+Checking for function "valloc" : YES 
+Checking for function "memalign" : YES 
+Initialized empty Git repository in /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/subprojects/keycodemapdb/.git/
+From https://gitlab.com/qemu-project/keycodemapdb
+ * branch            f5772a62ec52591ff6870b7e8ef32482371f22c6 -> FETCH_HEAD
+HEAD is now at f5772a6 Add Qemu qcode support for F13 to F24
+Initialized empty Git repository in /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/subprojects/berkeley-softfloat-3/.git/
+From https://gitlab.com/qemu-project/berkeley-softfloat-3
+ * branch            b64af41c3276f97f0e181920400ee056b9c88037 -> FETCH_HEAD
+HEAD is now at b64af41 Fix typo in function 'softfloat_propagateNaNF128M' for RISC-V.
+Initialized empty Git repository in /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/subprojects/berkeley-testfloat-3/.git/
+From https://gitlab.com/qemu-project/berkeley-testfloat-3
+ * branch            e7af9751d9f9fd3b47911f51a5cfd08af256a9ab -> FETCH_HEAD
+HEAD is now at e7af975 Fix -Wreturn-type errors in fNNRandom
+Checking for function "ppoll" : YES 
+Checking for function "preadv" : YES 
+Checking for function "pthread_fchdir_np" : NO 
+Checking for function "sendfile" : YES 
+Checking for function "setns" : YES 
+Checking for function "unshare" : YES 
+Checking for function "syncfs" : YES 
+Checking for function "sync_file_range" : YES 
+Checking for function "timerfd_create" : YES 
+Checking for function "copy_file_range" : YES 
+Checking for function "getifaddrs" : YES 
+Checking for function "openpty" with dependency -lutil: YES 
+Checking for function "strchrnul" : YES 
+Checking for function "system" : YES 
+Checking for function "getloadavg" : YES 
+Header "linux/blkzoned.h" has symbol "BLKOPENZONE" : YES 
+Header "sys/epoll.h" has symbol "epoll_create1" : YES 
+Header "linux/falloc.h" has symbol "FALLOC_FL_PUNCH_HOLE" : YES 
+Header "linux/falloc.h" has symbol "FALLOC_FL_KEEP_SIZE" : YES 
+Header "linux/falloc.h" has symbol "FALLOC_FL_ZERO_RANGE" : YES 
+Has header "linux/fiemap.h" : YES 
+Header "linux/fs.h" has symbol "FS_IOC_FIEMAP" : YES 
+Checking for function "getrandom" : YES 
+Header "sys/random.h" has symbol "GRND_NONBLOCK" : YES 
+Header "sys/inotify.h" has symbol "inotify_init" : YES 
+Header "sys/inotify.h" has symbol "inotify_init1" : YES 
+Header "sys/prctl.h" has symbol "PR_SET_TIMERSLACK" : YES 
+Header "linux/rtnetlink.h" has symbol "IFLA_PROTO_DOWN" : YES 
+Header "sys/sysmacros.h" has symbol "makedev" : YES 
+Header "getopt.h" has symbol "optreset" : NO 
+Header "netinet/in.h" has symbol "IPPROTO_MPTCP" : YES 
+Checking whether type "struct sigevent" has member "sigev_notify_thread_id" : NO 
+Checking whether type "struct stat" has member "st_atim" : YES 
+Checking whether type "struct blk_zone" has member "capacity" : YES 
+Checking for type "struct iovec" : YES 
+Checking for type "struct utmpx" : YES 
+Checking for type "struct mmsghdr" : YES 
+Header "linux/vm_sockets.h" has symbol "AF_VSOCK" : YES 
+Program scripts/minikconf.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/minikconf.py)
+Configuring arm-softmmu-config-target.h using configuration
+Configuring arm-softmmu-config-devices.mak with command
+Reading depfile: /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/meson-private/arm-softmmu-config-devices.mak.d
+Configuring arm-softmmu-config-devices.h using configuration
+Program scripts/make-config-poison.sh found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/make-config-poison.sh)
+Dependency capstone skipped: feature capstone disabled
+Library fdt found: YES
+Configuring config-host.h using configuration
+Program scripts/hxtool found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/hxtool)
+Program scripts/shaderinclude.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/shaderinclude.py)
+Program scripts/qapi-gen.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/qapi-gen.py)
+Program scripts/qemu-version.sh found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/qemu-version.sh)
+
+Executing subproject libvhost-user 
+
+libvhost-user| Project name: libvhost-user
+libvhost-user| Project version: undefined
+libvhost-user| C compiler for the host machine: /usr/bin/clang -m64 -mcx16 (clang 18.1.3 "Ubuntu clang version 18.1.3 (1ubuntu1)")
+libvhost-user| C linker for the host machine: /usr/bin/clang -m64 -mcx16 ld.bfd 2.42
+libvhost-user| Compiler for C supports arguments -Wsign-compare: YES
+libvhost-user| Compiler for C supports arguments -Wdeclaration-after-statement: YES
+libvhost-user| Compiler for C supports arguments -Wstrict-aliasing: YES
+libvhost-user| Dependency threads found: YES unknown (cached)
+libvhost-user| Dependency glib-2.0 found: YES 2.80.0 (overridden)
+libvhost-user| Build targets in project: 9
+libvhost-user| Subproject libvhost-user finished.
+
+
+Executing subproject libvduse 
+
+libvduse| Project name: libvduse
+libvduse| Project version: undefined
+libvduse| C compiler for the host machine: /usr/bin/clang -m64 -mcx16 (clang 18.1.3 "Ubuntu clang version 18.1.3 (1ubuntu1)")
+libvduse| C linker for the host machine: /usr/bin/clang -m64 -mcx16 ld.bfd 2.42
+libvduse| Compiler for C supports arguments -Wsign-compare: YES (cached)
+libvduse| Compiler for C supports arguments -Wdeclaration-after-statement: YES (cached)
+libvduse| Compiler for C supports arguments -Wstrict-aliasing: YES (cached)
+libvduse| Build targets in project: 10
+libvduse| Subproject libvduse finished.
+
+
+Executing subproject keycodemapdb 
+
+keycodemapdb| Project name: keycodemapdb
+keycodemapdb| Project version: undefined
+keycodemapdb| Program tools/keymap-gen found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/subprojects/keycodemapdb/tools/keymap-gen)
+keycodemapdb| Build targets in project: 271
+keycodemapdb| Subproject keycodemapdb finished.
+
+Program scripts/decodetree.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/decodetree.py)
+Program ../scripts/modules/module_block.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/block/../scripts/modules/module_block.py)
+Program ../scripts/block-coroutine-wrapper.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/block/../scripts/block-coroutine-wrapper.py)
+Program scripts/modinfo-collect.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/modinfo-collect.py)
+Program scripts/modinfo-generate.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/modinfo-generate.py)
+Program nm found: YES
+Program scripts/undefsym.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/undefsym.py)
+Program scripts/feature_to_c.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/feature_to_c.py)
+Program dtc found: NO
+Configuring 50-edk2-i386-secure.json using configuration
+Configuring 50-edk2-x86_64-secure.json using configuration
+Configuring 60-edk2-aarch64.json using configuration
+Configuring 60-edk2-arm.json using configuration
+Configuring 60-edk2-i386.json using configuration
+Configuring 60-edk2-x86_64.json using configuration
+Program /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/sphinx-build skipped: feature docs disabled
+Program bash found: YES 5.2.21 (/usr/bin/bash)
+Program /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/decodetree.py found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/decodetree.py)
+
+Executing subproject berkeley-softfloat-3 
+
+berkeley-softfloat-3| Project name: berkeley-softfloat-3
+berkeley-softfloat-3| Project version: undefined
+berkeley-softfloat-3| C compiler for the host machine: /usr/bin/clang -m64 -mcx16 (clang 18.1.3 "Ubuntu clang version 18.1.3 (1ubuntu1)")
+berkeley-softfloat-3| C linker for the host machine: /usr/bin/clang -m64 -mcx16 ld.bfd 2.42
+berkeley-softfloat-3| Configuring platform.h using configuration
+berkeley-softfloat-3| Build targets in project: 404
+berkeley-softfloat-3| Subproject berkeley-softfloat-3 finished.
+
+
+Executing subproject berkeley-testfloat-3 
+
+berkeley-testfloat-3| Project name: berkeley-testfloat-3
+berkeley-testfloat-3| Project version: undefined
+berkeley-testfloat-3| C compiler for the host machine: /usr/bin/clang -m64 -mcx16 (clang 18.1.3 "Ubuntu clang version 18.1.3 (1ubuntu1)")
+berkeley-testfloat-3| C linker for the host machine: /usr/bin/clang -m64 -mcx16 ld.bfd 2.42
+berkeley-testfloat-3| Configuring platform.h using configuration
+berkeley-testfloat-3| Compiler for C supports arguments -Wno-ignored-pragmas: YES
+berkeley-testfloat-3| Build targets in project: 406
+berkeley-testfloat-3| Subproject berkeley-testfloat-3 finished.
+
+Program diff found: YES (/usr/bin/diff)
+Program dbus-daemon found: YES (/usr/bin/dbus-daemon)
+Run-time dependency gvnc-1.0 found: NO (tried pkgconfig)
+Run-time dependency sysprof-capture-4 found: NO (tried pkgconfig)
+Run-time dependency glib-2.0 found: YES 2.80.0
+Program initrd-stress.sh found: YES (/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/tests/migration/initrd-stress.sh)
+Build targets in project: 548
+NOTICE: Future-deprecated features used:
+ * 1.1.0: {'"boolean option" keyword argument "value" of type str'}
+
+qemu 8.2.0
+
+  Build environment
+    Build directory                              : /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build
+    Source path                                  : /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src
+    Download dependencies                        : YES
+
+  Directories
+    Build directory                              : /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build
+    Source path                                  : /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src
+    Download dependencies                        : YES
+    Install prefix                               : /usr/local
+    BIOS directory                               : share/qemu
+    firmware path                                : share/qemu-firmware
+    binary directory                             : /usr/local/bin
+    library directory                            : /usr/local/lib64
+    module directory                             : lib64/qemu
+    libexec directory                            : /usr/local/libexec
+    include directory                            : /usr/local/include
+    config directory                             : /usr/local/etc
+    local state directory                        : /var/local
+    Manual directory                             : /usr/local/share/man
+    Doc directory                                : /usr/local/share/doc
+
+  Host binaries
+    python                                       : /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 (version: 3.12)
+    sphinx-build                                 : NO
+    gdb                                          : /usr/bin/gdb-multiarch
+    iasl                                         : NO
+    genisoimage                                  : 
+
+  Configurable features
+    Documentation                                : NO
+    system-mode emulation                        : YES
+    user-mode emulation                          : NO
+    block layer                                  : YES
+    Install blobs                                : YES
+    module support                               : NO
+    fuzzing support                              : NO
+    Audio drivers                                : pa sndio oss
+    Trace backends                               : log
+    D-Bus display                                : YES
+    QOM debugging                                : YES
+    Relocatable install                          : YES
+    vhost-kernel support                         : YES
+    vhost-net support                            : YES
+    vhost-user support                           : YES
+    vhost-user-crypto support                    : YES
+    vhost-user-blk server support                : YES
+    vhost-vdpa support                           : YES
+    build guest agent                            : YES
+
+  Compilation
+    host CPU                                     : x86_64
+    host endianness                              : little
+    C compiler                                   : /usr/bin/clang -m64 -mcx16
+    Host C compiler                              : /usr/bin/clang -m64 -mcx16
+    C++ compiler                                 : NO
+    Objective-C compiler                         : NO
+    CFLAGS                                       : -I/usr/include/openssl -g -O2
+    LDFLAGS                                      : -I/usr/include/openssl -lcrypto
+    QEMU_CFLAGS                                  : -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -fno-strict-aliasing -fno-common -fwrapv -fstack-protector-strong
+    QEMU_LDFLAGS                                 : -fstack-protector-strong -Wl,-z,relro -Wl,-z,now -Wl,--warn-common
+    link-time optimization (LTO)                 : NO
+    PIE                                          : YES
+    static build                                 : NO
+    malloc trim support                          : YES
+    membarrier                                   : NO
+    debug graph lock                             : NO
+    debug stack usage                            : NO
+    mutex debugging                              : NO
+    memory allocator                             : system
+    avx2 optimization                            : YES
+    avx512bw optimization                        : YES
+    avx512f optimization                         : NO
+    gcov                                         : NO
+    thread sanitizer                             : NO
+    CFI support                                  : NO
+    strip binaries                               : NO
+    sparse                                       : NO
+    mingw32 support                              : NO
+
+  Cross compilers
+    arm                                          : /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 -B /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/tests/docker/docker.py --engine docker cc --cc arm-linux-gnueabihf-gcc -i qemu/debian-armhf-cross -s /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src --
+
+  Targets and accelerators
+    KVM support                                  : NO
+    HVF support                                  : NO
+    WHPX support                                 : NO
+    NVMM support                                 : NO
+    Xen support                                  : NO
+    Xen emulation                                : NO
+    TCG support                                  : YES
+    TCG backend                                  : native (x86_64)
+    TCG plugins                                  : YES
+    TCG debug enabled                            : NO
+    target list                                  : arm-softmmu
+    default devices                              : YES
+    out of process emulation                     : YES
+    vfio-user server                             : NO
+
+  Block layer support
+    coroutine backend                            : ucontext
+    coroutine pool                               : YES
+    Block whitelist (rw)                         : 
+    Block whitelist (ro)                         : 
+    Use block whitelist in tools                 : NO
+    VirtFS (9P) support                          : YES
+    VirtFS (9P) Proxy Helper support (deprecated): NO
+    Live block migration                         : YES
+    replication support                          : YES
+    bochs support                                : YES
+    cloop support                                : YES
+    dmg support                                  : YES
+    qcow v1 support                              : YES
+    vdi support                                  : YES
+    vhdx support                                 : YES
+    vmdk support                                 : YES
+    vpc support                                  : YES
+    vvfat support                                : YES
+    qed support                                  : YES
+    parallels support                            : YES
+    FUSE exports                                 : NO
+    VDUSE block exports                          : YES
+
+  Crypto
+    TLS priority                                 : NORMAL
+    GNUTLS support                               : NO
+    libgcrypt                                    : NO
+    nettle                                       : NO
+    AF_ALG support                               : NO
+    rng-none                                     : NO
+    Linux keyring                                : YES
+    Linux keyutils                               : NO
+
+  User interface
+    SDL support                                  : YES 2.30.0
+    SDL image support                            : NO
+    GTK support                                  : NO
+    pixman                                       : YES 0.42.2
+    VTE support                                  : NO
+    PNG support                                  : NO
+    VNC support                                  : YES
+    VNC SASL support                             : NO
+    VNC JPEG support                             : NO
+    spice protocol support                       : NO
+    curses support                               : YES
+    brlapi support                               : NO
+
+  Audio backends
+    OSS support                                  : YES
+    sndio support                                : YES 1.9.0
+    ALSA support                                 : YES 1.2.11
+    PulseAudio support                           : YES 16.1
+    PipeWire support                             : NO
+    JACK support                                 : NO
+
+  Network backends
+    AF_XDP support                               : NO
+    slirp support                                : NO
+    vde support                                  : NO
+    netmap support                               : NO
+    l2tpv3 support                               : YES
+
+  Dependencies
+    libtasn1                                     : NO
+    PAM                                          : NO
+    iconv support                                : YES
+    virgl support                                : NO
+    rutabaga support                             : NO
+    blkio support                                : NO
+    curl support                                 : YES 8.5.0
+    Multipath support                            : NO
+    Linux AIO support                            : NO
+    Linux io_uring support                       : NO
+    ATTR/XATTR support                           : YES
+    RDMA support                                 : NO
+    PVRDMA support                               : NO
+    fdt support                                  : system
+    libcap-ng support                            : NO
+    bpf support                                  : NO
+    rbd support                                  : NO
+    smartcard support                            : NO
+    U2F support                                  : NO
+    libusb                                       : NO
+    usb net redir                                : NO
+    OpenGL support (epoxy)                       : NO
+    GBM                                          : NO
+    libiscsi support                             : NO
+    libnfs support                               : NO
+    seccomp support                              : NO
+    GlusterFS support                            : NO
+    hv-balloon support                           : YES
+    TPM support                                  : YES
+    libssh support                               : NO
+    lzo support                                  : NO
+    snappy support                               : NO
+    bzip2 support                                : NO
+    lzfse support                                : NO
+    zstd support                                 : NO
+    NUMA host support                            : NO
+    capstone                                     : NO
+    libpmem support                              : NO
+    libdaxctl support                            : NO
+    libudev                                      : YES 255
+    FUSE lseek                                   : NO
+    selinux                                      : YES 3.5
+    libdw                                        : NO
+
+  Subprojects
+    berkeley-softfloat-3                         : YES
+    berkeley-testfloat-3                         : YES
+    keycodemapdb                                 : YES
+    libvduse                                     : YES
+    libvhost-user                                : YES
+
+  User defined options
+    Native files                                 : config-meson.cross
+    werror                                       : false
+    capstone                                     : disabled
+    cocoa                                        : disabled
+    docs                                         : disabled
+    plugins                                      : true
+    sdl                                          : enabled
+    slirp                                        : disabled
+
+Found ninja-1.11.1 at /usr/bin/ninja
+Running postconf script '/home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-build/pyvenv/bin/python3 /home/denken/ipod7g-hitachi-investigation/60_emulation/qemu-src/scripts/symlink-install-tree.py'

@@ -1,0 +1,435 @@
+t=          0us PROFILE identify=/home/denken/ipod7g-hitachi-investigation/20_iflash/ata/identify_info.bin smart=/home/denken/ipod7g-hitachi-investigation/20_iflash/ata/smart_data.bin strict=0 no_lba48=0 busy_ms=0 image_sectors=3897344
+t=          0us PROFILE id: w47=0x2001 w49=0x6c61 w53=0x7466 w60-61=3897344 w63=0x0007 w64=0x2020 w82=0x8801 w83=0x5004 w84=0x4000 w85=0x8800 w86=0x5000 w88=0x043f w93=0x0000 w100-103=3897344 w106=0x0000 w255=0x0000
+t=      34314us REG ATA_CFG = 0x00000001
+t=      52406us REG ATA_CFG = 0x00000000
+t=      72361us REG ATA_SWRST = 0x00000001
+t=      92342us REG ATA_SWRST = 0x00000000
+t=     412609us REG ATA_PIO_TIME = 0x000191f7
+t=     412714us REG ATA_CFG = 0x00000040
+t=     413064us #1 CMD 0xec IDENTIFY DEVICE             feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=     413077us INTRQ after CMD 0xec: status=0x58 error=0x00
+t=     413085us     -> status=0x58 error=0x00
+t=     413771us REG ATA_PIO_TIME = 0x000011f3
+t=     413901us REG ATA_UDMA_TIME = 0x02030a52
+t=     414116us #2 CMD 0xef SET FEATURES                feat=0x03 cnt=66 lba=1 dev=0xa0 [transfer mode UDMA2] => executed by drive model
+t=     414141us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     414149us     -> status=0x50 error=0x00
+t=     414279us #3 CMD 0xec IDENTIFY DEVICE             feat=0x03 cnt=66 lba=1 dev=0xa0 => executed by drive model
+t=     414290us INTRQ after CMD 0xec: status=0x58 error=0x00
+t=     414299us     -> status=0x58 error=0x00
+t=     417130us #4 CMD 0xc8 READ DMA                    feat=0x03 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     417485us REG ATA_CFG = 0x0000064c
+t=     418146us REG ATA_CFG = 0x00000640
+t=     418354us #5 CMD 0xc8 READ DMA                    feat=0x03 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     418363us REG ATA_CFG = 0x0000064c
+t=     418780us REG ATA_CFG = 0x00000640
+t=     418940us #6 CMD 0xc8 READ DMA                    feat=0x03 cnt=1 lba=49278 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     418956us REG ATA_CFG = 0x0000064c
+t=     419196us REG ATA_CFG = 0x00000640
+t=     419323us #7 CMD 0xc8 READ DMA                    feat=0x03 cnt=1 lba=98556 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     419334us REG ATA_CFG = 0x0000064c
+t=     419586us REG ATA_CFG = 0x00000640
+t=     419613us #8 CMD 0xc8 READ DMA                    feat=0x03 cnt=1 lba=197112 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     419622us REG ATA_CFG = 0x0000064c
+t=     419905us REG ATA_CFG = 0x00000640
+t=     419932us #9 CMD 0xc8 READ DMA                    feat=0x03 cnt=1 lba=394224 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     419941us REG ATA_CFG = 0x0000064c
+t=     420313us REG ATA_CFG = 0x00000640
+t=     420363us #10 CMD 0xc8 READ DMA                    feat=0x03 cnt=1 lba=394232 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     420369us REG ATA_CFG = 0x0000064c
+t=     420443us REG ATA_CFG = 0x00000640
+t=     421123us #11 CMD 0xc8 READ DMA                    feat=0x03 cnt=1 lba=63 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     421135us REG ATA_CFG = 0x0000064c
+t=     421436us REG ATA_CFG = 0x00000640
+t=     421447us #12 CMD 0xc8 READ DMA                    feat=0x03 cnt=1 lba=126 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     421453us REG ATA_CFG = 0x0000064c
+t=     421528us REG ATA_CFG = 0x00000640
+t=     421537us #13 CMD 0xc8 READ DMA                    feat=0x03 cnt=1 lba=252 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     421545us REG ATA_CFG = 0x0000064c
+t=     421610us REG ATA_CFG = 0x00000640
+t=     421618us #14 CMD 0xc8 READ DMA                    feat=0x03 cnt=1 lba=504 dev=0xe0 [LBA28, 4KiB-aligned=NO] => executed by drive model
+t=     421624us REG ATA_CFG = 0x0000064c
+t=     421687us REG ATA_CFG = 0x00000640
+t=     437424us #15 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     437446us REG ATA_CFG = 0x0000064c
+t=     437538us REG ATA_CFG = 0x00000640
+t=     437882us #16 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     437890us REG ATA_CFG = 0x0000064c
+t=     437952us REG ATA_CFG = 0x00000640
+t=     438145us #17 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     438151us REG ATA_CFG = 0x0000064c
+t=     438210us REG ATA_CFG = 0x00000640
+t=     438240us #18 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     438246us REG ATA_CFG = 0x0000064c
+t=     438299us REG ATA_CFG = 0x00000640
+t=     438391us #19 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     438398us REG ATA_CFG = 0x0000064c
+t=     438488us REG ATA_CFG = 0x00000640
+t=     438618us #20 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     438705us REG ATA_CFG = 0x0000064c
+t=     438976us REG ATA_CFG = 0x00000640
+t=     440002us #21 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     440047us REG ATA_CFG = 0x0000064c
+t=     440311us REG ATA_CFG = 0x00000640
+t=     440390us #22 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     440438us REG ATA_CFG = 0x0000064c (further CFG writes not logged)
+t=     446535us #23 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     447472us #24 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     448484us #25 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     450553us #26 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     451045us #27 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     451476us #28 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=394232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     452844us #29 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     453187us #30 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     453401us #31 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     453591us #32 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=394232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     455062us #33 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394488 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     455812us #34 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=394488 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     456123us #35 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=397904 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     456338us #36 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=397904 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     456658us #37 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     456824us #38 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=394232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     457153us #39 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     457366us #40 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     457584us #41 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     457777us #42 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     458759us #43 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     459007us #44 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     459199us #45 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     459348us #46 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=394232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     459435us #47 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     459499us #48 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     459688us #49 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     459753us #50 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     460073us #51 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=407992 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     461380us #52 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     461447us #53 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     461526us #54 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404120 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     461621us #55 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     461672us #56 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     462080us #57 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     462183us #58 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     462347us #59 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     466953us #60 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     467469us #61 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     467634us #62 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=455144 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     470482us #63 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     470709us #64 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     471109us #65 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     471415us #66 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     471461us #67 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     471576us #68 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     471977us #69 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     472036us #70 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     472111us #71 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     472226us #72 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464912 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     472981us #73 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394528 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     473224us #74 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394536 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     473526us #75 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464744 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     473906us #76 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     474207us #77 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=455144 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     474578us #78 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=455152 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     474892us #79 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=455160 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     474972us #80 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     475044us #81 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=455160 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     475151us #82 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=455144 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     475278us #83 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=455160 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     475376us #84 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=455168 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     475518us #85 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=455176 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     475635us #86 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     475692us #87 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=455176 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     475762us #88 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=455184 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     475830us #89 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464760 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     475886us #90 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464296 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     475940us #91 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=455320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     476286us #92 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     476338us #93 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     476387us #94 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401328 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     476719us #95 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     476773us #96 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     476850us #97 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465048 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     476933us #98 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465056 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     477399us #99 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394536 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     477458us #100 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465064 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     477576us #101 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465072 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     477701us #102 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465080 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     477823us #103 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465088 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     477990us #104 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     478035us #105 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     478112us #106 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465048 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     478163us #107 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465112 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     478284us #108 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465120 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     478397us #109 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465128 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     478498us #110 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     478545us #111 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     478614us #112 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465048 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     478672us #113 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465104 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     480348us #114 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     480632us #115 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     480769us #116 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=401328 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     480877us #117 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404136 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     480947us #118 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404200 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481025us #119 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405224 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481076us #120 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405888 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481127us #121 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405984 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481167us #122 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=408000 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481264us #123 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=412584 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481348us #124 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=421000 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481397us #125 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=421120 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481454us #126 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=421168 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481536us #127 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=421496 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481610us #128 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=422184 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481723us #129 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=423016 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481830us #130 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=437888 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481881us #131 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=443288 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     481984us #132 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=445456 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     482072us #133 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=446832 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     482180us #134 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     482657us #135 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464936 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     482732us #136 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465048 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     743973us #137 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=421096 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     750933us #138 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394496 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     751108us #139 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=421104 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     756342us #140 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448936 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     757041us #141 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465104 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     771504us #142 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404168 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     772719us #143 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394480 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     772901us #144 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404176 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     773084us #145 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404184 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     773242us #146 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404192 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     781733us #147 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405144 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     781951us #148 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394480 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     782000us #149 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405152 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     782092us #150 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405160 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     782199us #151 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405168 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     782349us #152 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404944 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     782619us #153 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404952 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     782735us #154 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404448 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     782834us #155 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404208 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     782945us #156 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404216 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     783036us #157 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404432 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     783128us #158 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405096 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     783241us #159 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404984 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     783342us #160 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404992 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     783433us #161 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405000 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     783525us #162 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     783674us #163 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404440 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     783756us #164 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404488 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     783916us #165 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405136 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     784067us #166 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405176 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     784155us #167 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405056 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     784275us #168 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405064 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     784379us #169 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405072 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     784465us #170 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404224 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     784615us #171 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     784689us #172 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404240 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     784760us #173 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404248 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     784829us #174 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404256 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     784903us #175 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404264 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     784985us #176 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404272 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785075us #177 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404280 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785152us #178 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404288 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785227us #179 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404296 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785302us #180 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404304 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785374us #181 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785448us #182 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785523us #183 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404328 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785604us #184 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404336 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785680us #185 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404344 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785753us #186 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404352 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785824us #187 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404360 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785896us #188 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404368 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     785969us #189 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404376 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     786043us #190 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404384 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     786136us #191 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404392 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     786370us #192 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404400 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     786451us #193 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404408 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     786727us #194 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404416 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     786904us #195 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404424 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     787310us #196 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404864 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     787425us #197 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404872 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     787506us #198 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404880 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     787586us #199 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404888 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     787868us #200 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404896 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     788033us #201 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404904 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     788368us #202 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404912 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     788468us #203 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404920 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     788714us #204 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404928 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     789019us #205 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404936 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     789127us #206 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404680 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     789271us #207 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404688 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     789357us #208 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404696 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     789434us #209 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404704 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     789517us #210 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404712 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     789613us #211 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404720 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     789700us #212 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404728 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     789776us #213 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404736 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     789856us #214 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404744 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     789935us #215 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404752 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790013us #216 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404760 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790089us #217 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404768 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790166us #218 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404776 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790243us #219 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404784 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790323us #220 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404792 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790399us #221 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404800 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790476us #222 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404808 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790560us #223 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404816 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790639us #224 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404824 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790723us #225 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404832 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790810us #226 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404840 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790896us #227 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404848 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     790972us #228 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404856 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     791049us #229 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404672 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     791131us #230 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405112 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     791215us #231 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405088 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     791307us #232 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405080 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     791388us #233 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405120 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     791506us #234 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405128 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     791581us #235 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404456 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     791679us #236 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404464 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     791766us #237 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404472 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     791859us #238 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404976 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     791950us #239 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405104 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     792043us #240 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405016 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     792152us #241 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405024 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     792273us #242 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405032 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     792359us #243 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405040 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     792440us #244 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405048 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     792661us #245 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452072 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     792921us #246 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464888 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793068us #247 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394528 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793163us #248 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=454736 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793246us #249 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=454232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793293us #250 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452072 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793349us #251 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452080 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793406us #252 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452088 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793469us #253 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452096 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793525us #254 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452104 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793579us #255 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452112 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793630us #256 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452120 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793681us #257 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452128 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793734us #258 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452136 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793784us #259 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452144 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793835us #260 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452152 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793887us #261 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452160 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     793940us #262 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452168 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794006us #263 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452176 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794058us #264 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452184 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794117us #265 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452192 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794171us #266 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452200 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794212us #267 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=454232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794247us #268 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452200 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794292us #269 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452208 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794354us #270 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452216 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794391us #271 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452072 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794513us #272 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452216 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794568us #273 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452224 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794624us #274 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794668us #275 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452072 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794707us #276 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794754us #277 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452240 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794809us #278 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452248 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794866us #279 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452256 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794918us #280 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452264 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     794972us #281 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452272 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795020us #282 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452280 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795075us #283 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452288 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795130us #284 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452296 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795179us #285 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452304 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795231us #286 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452312 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795283us #287 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452320 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795340us #288 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452328 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795391us #289 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452336 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795449us #290 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452344 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795506us #291 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=454232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795541us #292 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452352 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795596us #293 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452360 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795654us #294 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=452368 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795791us #295 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=454864 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     795875us #296 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464896 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     796019us #297 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=454880 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     796206us #298 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=454864 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     796399us #299 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=454880 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     796540us #300 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448976 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     796631us #301 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464904 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     796771us #302 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394520 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     796851us #303 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394528 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     796917us #304 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=451480 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     796992us #305 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=450968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     797113us #306 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448976 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     797405us #307 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=450968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     797492us #308 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448976 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     804261us #309 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405184 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     804565us #310 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405192 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     804762us #311 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405184 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     804979us #312 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405192 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     805127us #313 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405200 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     808681us #314 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404496 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     808992us #315 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404504 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     809172us #316 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404512 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     809398us #317 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404520 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     809472us #318 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404528 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     809556us #319 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404536 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     809776us #320 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404544 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     810013us #321 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404552 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     810228us #322 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404560 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     810298us #323 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404568 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     810355us #324 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404576 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     810411us #325 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404584 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     810470us #326 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404592 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     810533us #327 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404600 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     810761us #328 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404608 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     810818us #329 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404616 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     810880us #330 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404624 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     810938us #331 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404632 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     811157us #332 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404640 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     811384us #333 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404648 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     811447us #334 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404656 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     811536us #335 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405008 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     811861us #336 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404960 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     812271us #337 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404664 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     812336us #338 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404480 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     812410us #339 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405096 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     812518us #340 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404432 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     812791us #341 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404448 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     813094us #342 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404944 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     813393us #343 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404952 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     813471us #344 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404208 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     813590us #345 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=404216 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     813912us #346 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405144 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     814201us #347 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405152 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     814431us #348 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405160 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     814688us #349 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=405168 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     814857us #350 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448976 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     815327us #351 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464904 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     815427us #352 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=464904 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     815778us #353 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     815896us #354 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394536 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     815962us #355 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=394536 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     816133us #356 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=397952 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     816210us #357 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=397952 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     816310us #358 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=394232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     816363us #359 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=394232 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     816410us #360 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     816457us #361 CMD 0xca WRITE DMA                   feat=0x03 cnt=8 lba=448968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     816742us #362 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448976 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     816891us #363 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464904 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     817083us #364 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=451480 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     817190us #365 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=450968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     817316us #366 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448976 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     817631us #367 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=450968 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=     817744us #368 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448976 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=    1492698us #369 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=464920 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=    1493217us #370 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=406520 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=    1493592us #371 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=421088 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=    1493771us #372 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448944 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=    1493962us #373 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465032 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=    1494141us #374 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=465040 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=    1494317us #375 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=448928 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=    1494476us #376 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=421112 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=    1494649us #377 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=406512 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=    1494831us #378 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=421080 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=    1494999us #379 CMD 0xc8 READ DMA                    feat=0x03 cnt=8 lba=420992 dev=0xe0 [LBA28, 4KiB-aligned=yes] => executed by drive model
+t=    6912633us #380 CMD 0xe7 FLUSH CACHE                 feat=0x03 cnt=256 lba=421000 dev=0xa0 => executed by drive model
+t=    6912699us     -> status=0xc0 error=0x00
+t=    6912953us INTRQ after CMD 0xe7: status=0x50 error=0x00

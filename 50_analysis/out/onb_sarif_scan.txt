@@ -1,0 +1,127 @@
+# RepriseOS 40_src/repriseos: 2.0.1/2.0.4 @ 90fec6f0f1, 2.0.5 @ 141d73af02
+2.0.1: 39 modules
+2.0.4: 39 modules
+2.0.5: 39 modules
+all memory sections refer to an external .sarif.bytes file (no code bytes in the repo): True
+
+## module layout 2.0.1 vs 2.0.4: 37 identical, 2 different
+identical: Aes Ata BatteryTrap Bds ChipId ClockAndReset Cpu DetectReset DiskIo Display DmaLight DrawJpeg DrawLogo DxeLtc4066 DxeMain DxeSmbus DxeSst25 DxeStatusCode FileSystemRead Gpio ImageManagerSecurity InterruptController IpodFirmwareFS JpegDecoder Lcd MemoryAllocator Partition ROM S5L8900Metronome S5L8900Timer Sha1 SoftwareVersion Spi SystemConfig SystemTimer TouchWheel Usb
+DIFF DisplayPlatform: .text 1332->1340, .data 780->804
+DIFF DxePcf50635: .text 3284->3300, .data 236->220
+
+## module layout 2.0.4 vs 2.0.5: 37 identical, 2 different
+identical: Aes Ata BatteryTrap Bds ChipId ClockAndReset Cpu DetectReset DiskIo Display DisplayPlatform DmaLight DrawJpeg DrawLogo DxeLtc4066 DxeMain DxeSmbus DxeSst25 DxeStatusCode FileSystemRead Gpio ImageManagerSecurity InterruptController IpodFirmwareFS JpegDecoder Lcd MemoryAllocator Partition ROM S5L8900Metronome S5L8900Timer SoftwareVersion Spi SystemConfig SystemTimer TouchWheel Usb
+DIFF DxePcf50635: .text 3300->3304, .data 220->248
+DIFF Sha1: .text 1332->1336, .data 76->72
+
+## 2.0.1 Ata-084239de-b440-4046-af54-31ca8b9a6b7f: 86 functions; named: entry@0x2e6+250
+sections: .headers 544 B, .text 9612 B, .data 1684 B, .reloc 160 B, .debug 128 B
+  ATA_CFG                      FUN_00000ebe WRITE x1; FUN_00000ec6 READ x4; FUN_00000ec6 WRITE x4; FUN_00000f32 READ x1; FUN_00000f32 WRITE x1; FUN_0000132a WRITE x1
+  ATA_COMMAND                  FUN_00000f32 WRITE x2
+  ATA_CONTROL                  FUN_00000516 DATA x1; FUN_0000132a READ x3; FUN_0000132a WRITE x3; FUN_000021b8 WRITE x1
+  ATA_DMA_ADDR                 FUN_00000ec6 WRITE x1
+  ATA_IRQ                      FUN_00000474 READ x1; FUN_00000516 READ x1; FUN_00000516 WRITE x1; FUN_00000f32 READ x1; FUN_00000f32 WRITE x1
+  ATA_IRQ_MASK                 FUN_00000474 WRITE x1; FUN_00000a2c WRITE x1
+  ATA_PIO_RDATA                FUN_000022f2 READ x1; FUN_00002310 READ x1
+  ATA_PIO_READY                FUN_000022f2 READ x2; FUN_00002310 READ x2; FUN_0000232a READ x1; FUN_00002338 READ x1
+  ATA_SBUF_SIZE                FUN_00000ec6 WRITE x1
+  ATA_SBUF_START               FUN_00000ec6 WRITE x1
+  ATA_SWRST                    FUN_000012ea READ x2; FUN_000012ea WRITE x2
+  ATA_TBUF_SIZE                FUN_00000ec6 WRITE x1
+  ATA_TBUF_START               FUN_00000ec6 WRITE x1
+  ATA_XFR_NUM                  FUN_00000ec6 WRITE x1
+  FMC / ATA_UNKNOWN (Rockbox) 0x38a00000 FUN_000021b8 WRITE x1
+  GPIO / PCON 0x3cf0010c       FUN_000021b8 WRITE x1
+  GPIO / PCON 0x3cf00380       FUN_000021b8 WRITE x1
+  SDCI (CE-ATA) 0x38b00000     FUN_00001390 WRITE x1; FUN_000013f8 READ x1
+  SDCI (CE-ATA) 0x38b00004     FUN_00001398 WRITE x1
+  SDCI (CE-ATA) 0x38b00008     FUN_000013a0 WRITE x1
+  SDCI (CE-ATA) 0x38b0000c     FUN_000013a8 WRITE x1
+  SDCI (CE-ATA) 0x38b00010     FUN_00001418 READ x1
+  SDCI (CE-ATA) 0x38b00014     FUN_000013b0 WRITE x1
+  SDCI (CE-ATA) 0x38b00018     FUN_00001420 READ x1
+  SDCI (CE-ATA) 0x38b00020     FUN_00001430 READ x1
+  SDCI (CE-ATA) 0x38b00030     FUN_000013b8 WRITE x1
+  SDCI (CE-ATA) 0x38b00038     FUN_000013c0 WRITE x1; FUN_00001458 READ x1
+  SDCI (CE-ATA) 0x38b0003c     FUN_000013c8 WRITE x1; FUN_00001460 READ x1
+  SDCI (CE-ATA) 0x38b00040     FUN_000013d0 WRITE x1
+  SDCI (CE-ATA) 0x38b00044     FUN_000013d8 WRITE x1
+  SDCI (CE-ATA) 0x38b00048     FUN_000013e0 WRITE x1
+  SDCI (CE-ATA) 0x38b0004c     FUN_000013e8 WRITE x1
+  SDCI (CE-ATA) 0x38b0006c     FUN_000013f0 WRITE x1
+
+## 2.0.4 Ata-084239de-b440-4046-af54-31ca8b9a6b7f: 89 functions; named: Ata_ModuleEntry@0x2e6+250, IdentifyAta@0xa58+262, PowerAta@0xb7e+294, InitializeAta@0x1328+62
+sections: .headers 544 B, .text 9612 B, .data 1684 B, .reloc 160 B, .debug 128 B
+  ATA_CFG                      FUN_00000eca WRITE x1; FUN_00000ed2 READ x4; FUN_00000ed2 WRITE x4; FUN_00000f3e READ x1; FUN_00000f3e WRITE x1; InitializeAta@0x1328 WRITE x1
+  ATA_COMMAND                  FUN_00000f3e WRITE x2
+  ATA_CONTROL                  FUN_000021b8 WRITE x1; InitializeAta@0x1328 READ x3; InitializeAta@0x1328 WRITE x3
+  ATA_DMA_ADDR                 FUN_00000ed2 WRITE x1
+  ATA_IRQ                      FUN_00000474 READ x1; FUN_00000516 READ x1; FUN_00000516 WRITE x1; FUN_00000f3e READ x1; FUN_00000f3e WRITE x1
+  ATA_IRQ_MASK                 FUN_00000474 WRITE x1; FUN_00000a34 WRITE x1
+  ATA_PIO_RDATA                FUN_000022f2 READ x1; FUN_00002310 READ x1
+  ATA_PIO_READY                FUN_000022f2 READ x2; FUN_00002310 READ x2; FUN_0000232a READ x1; FUN_00002338 READ x1
+  ATA_SBUF_SIZE                FUN_00000ed2 WRITE x1
+  ATA_SBUF_START               FUN_00000ed2 WRITE x1
+  ATA_SWRST                    FUN_000012e8 READ x2; FUN_000012e8 WRITE x2
+  ATA_TBUF_SIZE                FUN_00000ed2 WRITE x1
+  ATA_TBUF_START               FUN_00000ed2 WRITE x1
+  ATA_XFR_NUM                  FUN_00000ed2 WRITE x1
+  FMC / ATA_UNKNOWN (Rockbox) 0x38a00000 FUN_000021b8 WRITE x1
+  GPIO / PCON 0x3cf0010c       FUN_000021b8 WRITE x1
+  GPIO / PCON 0x3cf00380       FUN_000021b8 WRITE x1
+  SDCI (CE-ATA) 0x38b00000     FUN_00001390 WRITE x1; FUN_000013f8 READ x1
+  SDCI (CE-ATA) 0x38b00004     FUN_00001398 WRITE x1
+  SDCI (CE-ATA) 0x38b00008     FUN_000013a0 WRITE x1
+  SDCI (CE-ATA) 0x38b0000c     FUN_000013a8 WRITE x1
+  SDCI (CE-ATA) 0x38b00010     FUN_00001418 READ x1
+  SDCI (CE-ATA) 0x38b00014     FUN_000013b0 WRITE x1
+  SDCI (CE-ATA) 0x38b00018     FUN_00001420 READ x1
+  SDCI (CE-ATA) 0x38b00020     FUN_00001430 READ x1
+  SDCI (CE-ATA) 0x38b00030     FUN_000013b8 WRITE x1
+  SDCI (CE-ATA) 0x38b00038     FUN_000013c0 WRITE x1; FUN_00001458 READ x1
+  SDCI (CE-ATA) 0x38b0003c     FUN_000013c8 WRITE x1; FUN_00001460 READ x1
+  SDCI (CE-ATA) 0x38b00040     FUN_000013d0 WRITE x1
+  SDCI (CE-ATA) 0x38b00044     FUN_000013d8 WRITE x1
+  SDCI (CE-ATA) 0x38b00048     FUN_000013e0 WRITE x1
+  SDCI (CE-ATA) 0x38b0004c     FUN_000013e8 WRITE x1
+  SDCI (CE-ATA) 0x38b0006c     FUN_000013f0 WRITE x1
+
+## 2.0.5 Ata-084239de-b440-4046-af54-31ca8b9a6b7f: 87 functions; named: entry@0x2e6+250
+sections: .headers 544 B, .text 9612 B, .data 1684 B, .reloc 160 B, .debug 128 B
+  ATA_CFG                      FUN_00000eca WRITE x1; FUN_00000ed2 READ x4; FUN_00000ed2 WRITE x4; FUN_00000f3e READ x1; FUN_00000f3e WRITE x1; FUN_00001328 WRITE x1
+  ATA_COMMAND                  FUN_00000f3e WRITE x2
+  ATA_CONTROL                  FUN_00000516 DATA x1; FUN_00001328 READ x3; FUN_00001328 WRITE x3; FUN_000021b8 WRITE x1
+  ATA_DMA_ADDR                 FUN_00000ed2 WRITE x1
+  ATA_IRQ                      FUN_00000474 READ x1; FUN_00000516 READ x1; FUN_00000516 WRITE x1; FUN_00000f3e READ x1; FUN_00000f3e WRITE x1
+  ATA_IRQ_MASK                 FUN_00000474 WRITE x1; FUN_00000a34 WRITE x1
+  ATA_PIO_RDATA                FUN_000022f2 READ x1; FUN_00002310 READ x1
+  ATA_PIO_READY                FUN_000022f2 READ x2; FUN_00002310 READ x2; FUN_0000232a READ x1; FUN_00002338 READ x1
+  ATA_SBUF_SIZE                FUN_00000ed2 WRITE x1
+  ATA_SBUF_START               FUN_00000ed2 WRITE x1
+  ATA_SWRST                    FUN_000012e8 READ x2; FUN_000012e8 WRITE x2
+  ATA_TBUF_SIZE                FUN_00000ed2 WRITE x1
+  ATA_TBUF_START               FUN_00000ed2 WRITE x1
+  ATA_XFR_NUM                  FUN_00000ed2 WRITE x1
+  FMC / ATA_UNKNOWN (Rockbox) 0x38a00000 FUN_000021b8 WRITE x1
+  GPIO / PCON 0x3cf0010c       FUN_000021b8 WRITE x1
+  GPIO / PCON 0x3cf00380       FUN_000021b8 WRITE x1
+  SDCI (CE-ATA) 0x38b00000     FUN_00001390 WRITE x1; FUN_000013f8 READ x1
+  SDCI (CE-ATA) 0x38b00004     FUN_00001398 WRITE x1
+  SDCI (CE-ATA) 0x38b00008     FUN_000013a0 WRITE x1
+  SDCI (CE-ATA) 0x38b0000c     FUN_000013a8 WRITE x1
+  SDCI (CE-ATA) 0x38b00010     FUN_00001418 READ x1
+  SDCI (CE-ATA) 0x38b00014     FUN_000013b0 WRITE x1
+  SDCI (CE-ATA) 0x38b00018     FUN_00001420 READ x1
+  SDCI (CE-ATA) 0x38b00020     FUN_00001430 READ x1
+  SDCI (CE-ATA) 0x38b00030     FUN_000013b8 WRITE x1
+  SDCI (CE-ATA) 0x38b00038     FUN_000013c0 WRITE x1; FUN_00001458 READ x1
+  SDCI (CE-ATA) 0x38b0003c     FUN_000013c8 WRITE x1; FUN_00001460 READ x1
+  SDCI (CE-ATA) 0x38b00040     FUN_000013d0 WRITE x1
+  SDCI (CE-ATA) 0x38b00044     FUN_000013d8 WRITE x1
+  SDCI (CE-ATA) 0x38b00048     FUN_000013e0 WRITE x1
+  SDCI (CE-ATA) 0x38b0004c     FUN_000013e8 WRITE x1
+  SDCI (CE-ATA) 0x38b0006c     FUN_000013f0 WRITE x1
+
+Ata MMIO references 2.0.4 vs 2.0.5: all kinds equal: False (68 vs 69); READ/WRITE equal (same source addresses): True; non-READ/WRITE differences: 0x516->0x38700000 DATA
+
+Ata MMIO references 2.0.1 vs 2.0.4: all kinds equal: False (69 vs 68); READ/WRITE equal (same source addresses): False; non-READ/WRITE differences: 0x516->0x38700000 DATA

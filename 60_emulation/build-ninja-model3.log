@@ -1,0 +1,3 @@
+[1/6] Generating qemu-version.h with a custom command (wrapped by meson to capture output)
+[2/3] Compiling C object libqemu-arm-softmmu.fa.p/hw_arm_ipod_classic_ipod_classic_ata.c.o
+[3/3] Linking target qemu-system-arm

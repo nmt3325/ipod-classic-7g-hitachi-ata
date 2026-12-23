@@ -1,0 +1,58 @@
+# Deliberately exclude all Apple firmware dumps/IPSWs, decrypted OSOS/ONB binaries,
+# raw disk images, third-party upstream clones, build outputs, release tarballs,
+# and personal file manifests (matching 90_report/make_dist_tar.sh).
+
+# Transfer archives & raw originals
+00_transfer/
+01_original/
+
+# Raw firmware / data partitions & personal disk file listing
+10_hitachi/disk/firmware-*.img
+10_hitachi/disk/data-first-1MiB.img
+10_hitachi/disk/file-manifest.tsv
+20_iflash/disk/firmware-*.img
+
+# Reference IPSWs & third-party source clones
+30_reference/ipsw/
+40_src/
+
+# Emulation upstream sources, builds, large disk images & firmware inputs
+60_emulation/qemu-src/
+60_emulation/qemu-build/
+60_emulation/images/*.img
+60_emulation/images/stage/
+60_emulation/forks/smspiegel-src/
+60_emulation/forks/smspiegel-build/
+60_emulation/forks/inputs/
+
+# RepriseOS binary bundles, installers, NOR/BootROM dumps & patched OSOS images
+70_repriseos_prep/*.zip
+70_repriseos_prep/*.exe
+70_repriseos_prep/*.ipsw
+70_repriseos_prep/*.bin
+
+# Distribution tarballs & Python bytecode
+dist/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Safety-net patterns for Apple/device binary artifacts anywhere in tree
+*.ipsw
+*.img1
+Firmware-3*.dmg
+osos*.bin
+osos*.body
+osos*.img
+reprise-body.bin
+reprise_v*.bin
+nor_backup_*.bin
+bootrom_*.bin
+
+# Scratch report edit backups
+90_report/edits/
+
+# Checksum / SHA256 files
+*.sha256
+SHA256SUMS
+*-sha256.txt

@@ -1,0 +1,940 @@
+{
+ "capacity": {
+  "hitachi": {
+   "lba28": 78140160,
+   "lba48": 78140160,
+   "bytes": 40007761920,
+   "blocks4k": 9767520,
+   "rem512": 0,
+   "last4k": 9767519
+  },
+  "iflash": {
+   "lba28": 3897344,
+   "lba48": 3897344,
+   "bytes": 1995440128,
+   "blocks4k": 487168,
+   "rem512": 0,
+   "last4k": 487167
+  }
+ },
+ "mbr": {
+  "hitachi_pre": {
+   "disk_signature": 1049333328,
+   "boot_sig": "55aa",
+   "entries": [
+    {
+     "slot": 1,
+     "boot": 0,
+     "chs_start": [
+      0,
+      1,
+      1
+     ],
+     "type": 63,
+     "chs_end": [
+      1023,
+      254,
+      63
+     ],
+     "start": 63,
+     "size": 16384,
+     "raw": "000101003ffeffff3f00000000400000"
+    },
+    {
+     "slot": 2,
+     "boot": 128,
+     "chs_start": [
+      1023,
+      254,
+      63
+     ],
+     "type": 11,
+     "chs_end": [
+      1023,
+      254,
+      63
+     ],
+     "start": 16510,
+     "size": 9751009,
+     "raw": "80feffff0bfeffff7e400000e1c99400"
+    },
+    {
+     "slot": 3,
+     "boot": 0,
+     "chs_start": [
+      0,
+      0,
+      0
+     ],
+     "type": 0,
+     "chs_end": [
+      0,
+      0,
+      0
+     ],
+     "start": 0,
+     "size": 0,
+     "raw": "00000000000000000000000000000000"
+    },
+    {
+     "slot": 4,
+     "boot": 0,
+     "chs_start": [
+      0,
+      0,
+      0
+     ],
+     "type": 0,
+     "chs_end": [
+      0,
+      0,
+      0
+     ],
+     "start": 0,
+     "size": 0,
+     "raw": "00000000000000000000000000000000"
+    }
+   ],
+   "code_nonzero": false,
+   "sha256_block": "823871526218f338a586d5724be64c0ff9741cec9cee6d45c595dcd38cfe555b",
+   "block_len": 4096,
+   "nonzero_after_512": false,
+   "edk2_valid_4k": [
+    true,
+    "valid"
+   ],
+   "edk2_valid_512": [
+    true,
+    "valid"
+   ]
+  },
+  "hitachi_reconstructed": {
+   "disk_signature": 0,
+   "boot_sig": "55aa",
+   "entries": [
+    {
+     "slot": 1,
+     "boot": 128,
+     "chs_start": [
+      3,
+      17,
+      13
+     ],
+     "type": 12,
+     "chs_end": [
+      1023,
+      254,
+      63
+     ],
+     "start": 49278,
+     "size": 9718241,
+     "raw": "80110d030cfeffff7ec00000e1499400"
+    },
+    {
+     "slot": 2,
+     "boot": 0,
+     "chs_start": [
+      0,
+      1,
+      1
+     ],
+     "type": 63,
+     "chs_end": [
+      3,
+      16,
+      12
+     ],
+     "start": 63,
+     "size": 49152,
+     "raw": "000101003f100c033f00000000c00000"
+    },
+    {
+     "slot": 3,
+     "boot": 0,
+     "chs_start": [
+      0,
+      0,
+      0
+     ],
+     "type": 0,
+     "chs_end": [
+      0,
+      0,
+      0
+     ],
+     "start": 0,
+     "size": 0,
+     "raw": "00000000000000000000000000000000"
+    },
+    {
+     "slot": 4,
+     "boot": 0,
+     "chs_start": [
+      0,
+      0,
+      0
+     ],
+     "type": 0,
+     "chs_end": [
+      0,
+      0,
+      0
+     ],
+     "start": 0,
+     "size": 0,
+     "raw": "00000000000000000000000000000000"
+    }
+   ],
+   "code_nonzero": false,
+   "sha256_block": "ed188804e61cda9c363c6881afefa6e139c320841cc01cfbeea6d164de983fe5",
+   "block_len": 4096,
+   "nonzero_after_512": false,
+   "edk2_valid_4k": [
+    true,
+    "valid"
+   ],
+   "edk2_valid_512": [
+    true,
+    "valid"
+   ]
+  },
+  "iflash": {
+   "disk_signature": 0,
+   "boot_sig": "55aa",
+   "entries": [
+    {
+     "slot": 1,
+     "boot": 128,
+     "chs_start": [
+      3,
+      17,
+      13
+     ],
+     "type": 12,
+     "chs_end": [
+      30,
+      82,
+      51
+     ],
+     "start": 49278,
+     "size": 437889,
+     "raw": "80110d030c52331e7ec0000081ae0600"
+    },
+    {
+     "slot": 2,
+     "boot": 0,
+     "chs_start": [
+      0,
+      1,
+      1
+     ],
+     "type": 63,
+     "chs_end": [
+      3,
+      16,
+      12
+     ],
+     "start": 63,
+     "size": 49152,
+     "raw": "000101003f100c033f00000000c00000"
+    },
+    {
+     "slot": 3,
+     "boot": 0,
+     "chs_start": [
+      0,
+      0,
+      0
+     ],
+     "type": 0,
+     "chs_end": [
+      0,
+      0,
+      0
+     ],
+     "start": 0,
+     "size": 0,
+     "raw": "00000000000000000000000000000000"
+    },
+    {
+     "slot": 4,
+     "boot": 0,
+     "chs_start": [
+      0,
+      0,
+      0
+     ],
+     "type": 0,
+     "chs_end": [
+      0,
+      0,
+      0
+     ],
+     "start": 0,
+     "size": 0,
+     "raw": "00000000000000000000000000000000"
+    }
+   ],
+   "code_nonzero": false,
+   "sha256_block": "a303f53ee816660da8c11b5b375885121a85752b10c6e3057bd4e9be7590e8a2",
+   "block_len": 4096,
+   "nonzero_after_512": false,
+   "edk2_valid_4k": [
+    true,
+    "valid"
+   ],
+   "edk2_valid_512": [
+    true,
+    "valid"
+   ]
+  }
+ },
+ "mbr_diff_reconstructed_vs_iflash": [
+  [
+   "0x1c3",
+   "0xfe",
+   "0x52"
+  ],
+  [
+   "0x1c4",
+   "0xff",
+   "0x33"
+  ],
+  [
+   "0x1c5",
+   "0xff",
+   "0x1e"
+  ],
+  [
+   "0x1ca",
+   "0xe1",
+   "0x81"
+  ],
+  [
+   "0x1cb",
+   "0x49",
+   "0xae"
+  ],
+  [
+   "0x1cc",
+   "0x94",
+   "0x6"
+  ]
+ ],
+ "fw": {
+  "iflash_192MiB(also written to Hitachi)": {
+   "path": "20_iflash/disk/firmware-192MiB.img",
+   "size": 201326592,
+   "sha256": "3675164912049e218b324231966c726ca72a878fb12efc7d3c78b143ac5e9956",
+   "header": {
+    "stop_banner": true,
+    "copyright": "Copyright(C) 2001 Apple Computer, Inc.",
+    "hdr_magic": "]ih[",
+    "dir_offset": 16384,
+    "u16_108": 268,
+    "version": 3,
+    "index_offset": 20480
+   },
+   "index": [
+    {
+     "slot": 0,
+     "medium": "!ATA",
+     "name": "rsrc",
+     "id": 0,
+     "devOffset": 24576,
+     "len": 81788928,
+     "addr": 0,
+     "entryOffset": 3584,
+     "chksum": 832580331,
+     "vers": 0,
+     "loadAddr": 1761214472,
+     "chikuma_flags": 0,
+     "chikuma_off48": 24576,
+     "raw": "214154416372737200000000006000000000e00400000000000e0000eb2aa031000000000800fa68",
+     "used": true,
+     "img1": null,
+     "sha256": "322f784ae0d6a2d49b738bc493e8de4d2085aa11edb53cd5c91a4df62664611a",
+     "in_bounds": true,
+     "runs": [
+      [
+       "0x0",
+       "0x1000",
+       "ff"
+      ],
+      [
+       "0x1000",
+       "0x2a000",
+       "data"
+      ],
+      [
+       "0x2a000",
+       "0x2d000",
+       "zero"
+      ],
+      [
+       "0x2d000",
+       "0x51000",
+       "data"
+      ],
+      [
+       "0x51000",
+       "0x53000",
+       "zero"
+      ],
+      [
+       "0x53000",
+       "0x226000",
+       "data"
+      ],
+      [
+       "0x226000",
+       "0x228000",
+       "zero"
+      ],
+      [
+       "0x228000",
+       "0x67f000",
+       "data"
+      ]
+     ],
+     "bytesum32": 833624811,
+     "fat_bpb_off": 7680,
+     "fat_bpb": {
+      "jmp": "eb3c90",
+      "oem": "MTOOL399",
+      "bytes_per_sector": 512,
+      "sec_per_clus": 4,
+      "reserved": 1,
+      "nfats": 2,
+      "root_ent": 512,
+      "tot16": 0,
+      "media": 240,
+      "fatsz16": 156,
+      "spt": 32,
+      "heads": 16,
+      "hidden": 0,
+      "tot32": 159744,
+      "drv": 0,
+      "bootsig": 41,
+      "volid": "75a685ca",
+      "label": "IPODRESOURC",
+      "fstype": "FAT16   ",
+      "sig55aa": "55aa"
+     }
+    },
+    {
+     "slot": 1,
+     "medium": "!ATA",
+     "name": "osos",
+     "id": 0,
+     "devOffset": 81817600,
+     "len": 10598995,
+     "addr": 134217728,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 86016,
+     "loadAddr": 2127364104,
+     "chikuma_flags": 0,
+     "chikuma_off48": 81817600,
+     "raw": "21415441736f736f000000000070e00453baa100000000080000000000000000005001000800cd7e",
+     "used": true,
+     "img1": {
+      "ident": "8702",
+      "version": "1.0",
+      "enc_type": 3,
+      "entry": 0,
+      "data_sz": 10597864,
+      "sign_off": 10601043,
+      "cert_off": 10598000,
+      "cert_sz": 3043,
+      "info_sign": "635fc7ff5b0525837a8e658a8c4cd3b9"
+     },
+     "sha256": "e48ead9c3d68a39861622a9df9f584c26176683489e9fb84fd2c38f3a8f57678",
+     "in_bounds": true,
+     "runs": [
+      [
+       "0x0",
+       "0xa1ba53",
+       "data"
+      ]
+     ],
+     "bytesum32": 1350964855
+    },
+    {
+     "slot": 2,
+     "medium": "!ATA",
+     "name": "aupd",
+     "id": 1,
+     "devOffset": 92422144,
+     "len": 1169600,
+     "addr": 134217728,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 86016,
+     "loadAddr": 2144862216,
+     "chikuma_flags": 1,
+     "chikuma_off48": 92422144,
+     "raw": "21415441647075610100000000408205c0d81100000000080000000000000000005001000800d87f",
+     "used": true,
+     "img1": {
+      "ident": "8702",
+      "version": "1.0",
+      "enc_type": 3,
+      "entry": 0,
+      "data_sz": 1164356,
+      "sign_off": 1167539,
+      "cert_off": 1164496,
+      "cert_sz": 3043,
+      "info_sign": "063fbf7802b9de9c1b1e163db6af0189"
+     },
+     "sha256": "8aa4f8bd0cf1506d38ed11c05080875313fa30d4aa2b2bc934843576ee6b7cda",
+     "in_bounds": true,
+     "runs": [
+      [
+       "0x0",
+       "0x11d8c0",
+       "data"
+      ]
+     ],
+     "bytesum32": 148777587
+    },
+    {
+     "slot": 3,
+     "medium": "!ATA",
+     "name": "hash",
+     "id": 0,
+     "devOffset": 93593600,
+     "len": 4096,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 1044480,
+     "vers": 0,
+     "loadAddr": 7210336,
+     "chikuma_flags": 0,
+     "chikuma_off48": 93593600,
+     "raw": "2141544168736168000000000020940500100000000000000000000000f00f000000000060056e00",
+     "used": true,
+     "img1": null,
+     "sha256": "f47a8ec3e9aff2318d896942282ad4fe37d6391c82914f54a5da8a37de1300c6",
+     "in_bounds": true,
+     "runs": [
+      [
+       "0x0",
+       "0x1000",
+       "ff"
+      ]
+     ],
+     "bytesum32": 1044480
+    },
+    {
+     "slot": 4,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 4160,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 4294967295,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "000000000000000000000000000000004010000000000000000000000000000000000000ffffffff",
+     "used": false
+    },
+    {
+     "slot": 5,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 4294967295,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "000000000000000000000000000000000000000000000000000000000000000000000000ffffffff",
+     "used": false
+    },
+    {
+     "slot": 6,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 4294967295,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "000000000000000000000000000000000000000000000000000000000000000000000000ffffffff",
+     "used": false
+    },
+    {
+     "slot": 7,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 4294967295,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "000000000000000000000000000000000000000000000000000000000000000000000000ffffffff",
+     "used": false
+    },
+    {
+     "slot": 8,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 4294967295,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "000000000000000000000000000000000000000000000000000000000000000000000000ffffffff",
+     "used": false
+    },
+    {
+     "slot": 9,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 4294967295,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "000000000000000000000000000000000000000000000000000000000000000000000000ffffffff",
+     "used": false
+    },
+    {
+     "slot": 10,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    },
+    {
+     "slot": 11,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    }
+   ],
+   "min_blocks": 22851,
+   "page_runs_count": 209
+  },
+  "hitachi_pre_64MiB": {
+   "path": "10_hitachi/disk/firmware-64MiB.img",
+   "size": 67108864,
+   "sha256": "8e7c1f39840ed0a553474e0143ad5db585285ecf05ff8c92a144a46a7e05a590",
+   "header": {
+    "stop_banner": true,
+    "copyright": "Copyright(C) 2001 Apple Computer, Inc.",
+    "hdr_magic": "]ih[",
+    "dir_offset": 16384,
+    "u16_108": 268,
+    "version": 3,
+    "index_offset": 20480
+   },
+   "index": [
+    {
+     "slot": 0,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    },
+    {
+     "slot": 1,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    },
+    {
+     "slot": 2,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    },
+    {
+     "slot": 3,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    },
+    {
+     "slot": 4,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    },
+    {
+     "slot": 5,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    },
+    {
+     "slot": 6,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    },
+    {
+     "slot": 7,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    },
+    {
+     "slot": 8,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    },
+    {
+     "slot": 9,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    },
+    {
+     "slot": 10,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    },
+    {
+     "slot": 11,
+     "medium": "\u0000\u0000\u0000\u0000",
+     "name": "\u0000\u0000\u0000\u0000",
+     "id": 0,
+     "devOffset": 0,
+     "len": 0,
+     "addr": 0,
+     "entryOffset": 0,
+     "chksum": 0,
+     "vers": 0,
+     "loadAddr": 0,
+     "chikuma_flags": 0,
+     "chikuma_off48": 0,
+     "raw": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "used": false
+    }
+   ],
+   "page_runs_count": 247
+  }
+ },
+ "fw_remnants": [
+  {
+   "off": "0xc1000",
+   "abs_4k": 256,
+   "oem": "BSD  4.4",
+   "label": "HITAPOD    ",
+   "hidden": 256,
+   "tot32": 9767168,
+   "bps": 4096
+  },
+  {
+   "off": "0xc7000",
+   "abs_4k": 262,
+   "oem": "BSD  4.4",
+   "label": "HITAPOD    ",
+   "hidden": 256,
+   "tot32": 9767168,
+   "bps": 4096
+  }
+ ],
+ "old_data_bpb": {
+  "jmp": "eb5890",
+  "oem": "BSD  4.4",
+  "bytes_per_sector": 4096,
+  "sec_per_clus": 8,
+  "reserved": 32,
+  "nfats": 2,
+  "root_ent": 0,
+  "tot16": 0,
+  "media": 248,
+  "fatsz16": 0,
+  "spt": 32,
+  "heads": 255,
+  "hidden": 16510,
+  "tot32": 9751009,
+  "fatsz32": 1191,
+  "ext_flags": 0,
+  "fsver": 0,
+  "root_clus": 2,
+  "fsinfo": 1,
+  "bkboot": 6,
+  "drv": 128,
+  "bootsig": 41,
+  "volid": "dadb07eb",
+  "label": "ROCKBOX    ",
+  "fstype": "FAT32   ",
+  "reserved_0x34": "000000000000000000000000",
+  "sig55aa": "55aa"
+ }
+}

@@ -1,0 +1,42 @@
+# RepriseOS usb-helper layout check (file_layout_ok from usb-helper/layout.c)
+repriseos commit: 141d73af0214ff62f63ccfb330a406018dd15127
+layout.c sha256: 6c8e5a51422c09daca4fcef6aae41a399eac7468e8a0b96eba7be928ad48df10
+date: 2026-12-21T20:50:05Z
+
+## emulation image iflash-layout
+image: /home/denken/ipod7g-hitachi-investigation/60_emulation/images/iflash-layout.img (total 3897344 x 512-byte sectors)
+MBR entry 1: type=0x0c start=49278 count=437889
+  probe x1 lba=49278: sig=bbff bytes/sector=48127 -> no
+  probe x2 lba=98556: sig=3265 bytes/sector=19776 -> no
+  probe x4 lba=197112: sig=839a bytes/sector=60571 -> no
+  probe x8 lba=394224: sig=55aa bytes/sector=4096 -> boot sector found
+partition_scale=8
+file_layout_ok=1 error=0 (OK) failed_partition=0
+data volume: start=394224 end=3897336 (512-byte units), FAT sector size=4096
+exit=0
+
+## emulation image hitachi-layout
+image: /home/denken/ipod7g-hitachi-investigation/60_emulation/images/hitachi-layout.img (total 78140160 x 512-byte sectors)
+MBR entry 1: type=0x0c start=49278 count=9718241
+  probe x1 lba=49278: sig=bbff bytes/sector=48127 -> no
+  probe x2 lba=98556: sig=3265 bytes/sector=19776 -> no
+  probe x4 lba=197112: sig=839a bytes/sector=60571 -> no
+  probe x8 lba=394224: sig=55aa bytes/sector=4096 -> boot sector found
+partition_scale=8
+file_layout_ok=1 error=0 (OK) failed_partition=0
+data volume: start=394224 end=78140152 (512-byte units), FAT sector size=4096
+exit=0
+
+## old Hitachi layout (pre-rebuild MBR + old 64 MiB firmware partition + old FAT32 boot sector at 4K block 16510)
+image: /tmp/hitachi-old-layout.img (total 78140160 x 512-byte sectors)
+MBR entry 1: type=0x3f start=63 count=16384
+MBR entry 2: type=0x0b start=16510 count=9751009
+  probe x1 lba=16510: sig=0000 bytes/sector=0 -> no
+  probe x2 lba=33020: sig=6c02 bytes/sector=34447 -> no
+  probe x4 lba=66040: sig=2433 bytes/sector=13764 -> no
+  probe x8 lba=132080: sig=55aa bytes/sector=4096 -> boot sector found
+partition_scale=8
+file_layout_ok=1 error=0 (OK) failed_partition=0
+data volume: start=132080 end=78140152 (512-byte units), FAT sector size=4096
+exit=0
+

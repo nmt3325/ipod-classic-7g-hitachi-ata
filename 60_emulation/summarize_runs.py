@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Summarise every emulation run in runs/ into runs/RESULTS.md and runs/RESULTS.tsv.
+
+Usage:  python3 60_emulation/summarize_runs.py
+Reads only runs/<case>/{env.txt,ata.log,summary.txt}; never touches images.
+"""
+import collections
+import pathlib
+import re
+
+EMU = pathlib.Path(__file__).resolve().parent
+RUNS = EMU / "runs"
+
+# Final-screen fingerprints (sha256 of the raw 320x240 RGB frame, first 16 hex).
+# The two "menu" hashes differ only in the status-bar clock/battery area
+# (bbox (271,40)-(293,53); (189,40)-(295,53) for 2059fb08), because screenshots are
+# taken on wall-clock time.
+SCREENS = {
+    "34b249aa1b511041": "Rockbox main menu",
+    "1eff276ea3e7c5bb": "Rockbox main menu (status bar differs)",
+    "629333cbd04eb36a": "Rockbox main menu (status bar differs)",
+    "2059fb082edbfaf6": "Rockbox main menu (status bar differs)",
+    "40a8f3a48efed14a": "'ATA error: -2147483645' / 'Press button to debug' (apps/main.c v4.0)",
+    "bf9da4d8b262bbf8": "'No partition / found (0). / Insert USB cable / and fix it. / 4.0' (apps/main.c v4.0)",
+}
+
+CMD_RE = re.compile(r"t=\s*(\d+)us #(\d+) CMD 0x([0-9a-f]{2}) (.+?)\s+feat=0x([0-9a-f]{2}) cnt=(\d+) lba=(\d+) dev=0x([0-9a-f]{2})(.*)")
+
+
+def parse(case_dir):
+    env = (case_dir / "env.txt").read_text().splitlines()
+    envvars = [l[4:].split("=", 1)[0] + ("=" + l[4:].split("=", 1)[1].rsplit("/", 1)[-1] if "/" in l else "=" + l[4:].split("=", 1)[1])
+               for l in env if l.startswith("env ")]
+    log = (case_dir / "ata.log").read_text().splitlines() if (case_dir / "ata.log").exists() else []
+    summ = (case_dir / "summary.txt").read_text().splitlines()
+    cmds = collections.Counter()
+    setf = []
+    first_rw_us = None
+    last_cmd_us = None
+    lba48 = 0
+    for l in log:
+        m = CMD_RE.match(l)
+        if not m:
+            continue
+        t, _, op, name, feat, cnt, lba, dev, rest = m.groups()
+        t = int(t)
+        name = name.strip()
+        cmds[name] += 1
+        last_cmd_us = t
+        if op in ("c8", "ca", "25", "35", "20", "30", "24", "34") and first_rw_us is None:
+            first_rw_us = t
+        if op in ("24", "25", "34", "35", "27", "37", "ea", "2f"):
+            lba48 += 1
+        if op == "ef":
+            sub = re.search(r"\[(.*?)\]", rest)
+            setf.append("0x%s%s" % (feat, ("(" + sub.group(1) + ")") if sub else ""))
+    held_t = [int(re.match(r"t=\s*(\d+)us", l).group(1)) for l in log if " HOLD CMD " in l]
+    if held_t and (first_rw_us is None or held_t[0] < first_rw_us):
+        first_rw_us = held_t[0]
+    timing = {}
+    for l in log:
+        for reg in ("ATA_PIO_TIME", "ATA_UDMA_TIME", "ATA_MDMA_TIME"):
+            m = re.search(reg + r" = (0x[0-9a-f]+)", l)
+            if m:
+                timing[reg] = m.group(1)
+    last_shot = [s for s in summ if s.startswith("shot-")]
+    sha = last_shot[-1].split("sha=")[1] if last_shot else "-"
+    return {
+        "case": case_dir.name,
+        "env": ", ".join(e.replace("IPOD_", "") for e in envvars) or "(QEMU defaults)",
+        "IDENTIFY": cmds.get("IDENTIFY DEVICE", 0),
+        "SET FEATURES": cmds.get("SET FEATURES", 0),
+        "setf_list": " ".join(dict.fromkeys(setf)),
+        "READ DMA": cmds.get("READ DMA", 0),
+        "WRITE DMA": cmds.get("WRITE DMA", 0),
+        "FLUSH": cmds.get("FLUSH CACHE", 0),
+        "STANDBY": cmds.get("STANDBY IMMEDIATE", 0),
+        "other": sum(v for k, v in cmds.items() if k not in ("IDENTIFY DEVICE", "SET FEATURES", "READ DMA", "WRITE DMA", "FLUSH CACHE", "STANDBY IMMEDIATE")),
+        "48-bit cmds": lba48,
+        "ABORT": sum(1 for l in log if "ABORT" in l and "INJECTED" not in l),
+        "injected": sum(1 for l in log if "INJECTED" in l),
+        "SRST": sum(1 for l in log if "SRST=1" in l),
+        "held": len(held_t),
+        "held-cancelled": sum(1 for l in log if "HOLD-CANCEL" in l),
+        "first R/W [ms]": "%.1f" % (first_rw_us / 1000) if first_rw_us is not None else "-",
+        "last cmd [ms]": "%.1f" % (last_cmd_us / 1000) if last_cmd_us is not None else "-",
+        "PIO_TIME": timing.get("ATA_PIO_TIME", "-"),
+        "UDMA_TIME": timing.get("ATA_UDMA_TIME", "-"),
+        "final screen": SCREENS.get(sha, "unknown sha " + sha),
+        "sha": sha,
+    }
+
+
+rows = [parse(d) for d in sorted(RUNS.iterdir()) if d.is_dir() and (d / "env.txt").exists()]
+cols = ["case", "env", "IDENTIFY", "SET FEATURES", "READ DMA", "WRITE DMA", "FLUSH", "STANDBY", "other",
+        "48-bit cmds", "ABORT", "injected", "SRST", "held", "held-cancelled", "first R/W [ms]", "last cmd [ms]", "PIO_TIME", "UDMA_TIME",
+        "final screen"]
+with open(RUNS / "RESULTS.tsv", "w") as f:
+    f.write("\t".join(cols + ["sha", "setf_list"]) + "\n")
+    for r in rows:
+        f.write("\t".join(str(r[c]) for c in cols + ["sha", "setf_list"]) + "\n")
+with open(RUNS / "RESULTS.md", "w") as f:
+    f.write("# Emulation results (generated by 60_emulation/summarize_runs.py)\n\n")
+    f.write("OS under test: user's Rockbox 4.0 main firmware (`images/rockbox.bin`, loaded with `-kernel`).\n")
+    f.write("Times are QEMU virtual time from machine start.  'ABORT' counts commands the drive model\n")
+    f.write("rejected because the IDENTIFY image does not advertise them (strict mode).\n")
+    f.write("'held' = media commands that arrived before the modelled media-ready time (spin-up model 2,\n")
+    f.write("IPOD_ATA_MEDIA_READY_MS) and were held with BSY; 'held-cancelled' = of those, cancelled by the\n")
+    f.write("host's SRST after its timeout (they are not counted under READ DMA / WRITE DMA).\n")
+    f.write("'first R/W' = first media command issued (held or executed).\n\n")
+    f.write("| " + " | ".join(cols) + " |\n|" + "---|" * len(cols) + "\n")
+    for r in rows:
+        f.write("| " + " | ".join(str(r[c]) for c in cols) + " |\n")
+    f.write("\nSET FEATURES sub-commands seen per case:\n\n")
+    for r in rows:
+        f.write("- %s: %s\n" % (r["case"], r["setf_list"] or "-"))
+print((RUNS / "RESULTS.md").read_text())

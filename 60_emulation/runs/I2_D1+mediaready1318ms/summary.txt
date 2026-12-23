@@ -1,0 +1,9 @@
+shot-04s 320x240 lit=76800 sha=d4bf7f8b59ce456f
+shot-08s 320x240 lit=76800 sha=6ea66981e8acf5e7
+shot-12s 320x240 lit=76800 sha=6ea66981e8acf5e7
+shot-16s 320x240 lit=76800 sha=3942a546ad67966e
+shot-20s 320x240 lit=76800 sha=3942a546ad67966e
+shot-26s 320x240 lit=76800 sha=629333cbd04eb36a
+shot-32s 320x240 lit=76800 sha=629333cbd04eb36a
+ata.log lines=447 cmd-lines=389 abort-lines=0
+injected=0 error-irqs=0 srst=1

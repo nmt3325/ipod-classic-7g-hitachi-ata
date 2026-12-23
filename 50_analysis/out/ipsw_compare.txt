@@ -1,0 +1,29 @@
+user 20_iflash/disk/firmware-192MiB.img size 201326592 header {'stop_banner': True, 'copyright': 'Copyright(C) 2001 Apple Computer, Inc.', 'hdr_magic': ']ih[', 'dir_offset': 16384, 'u16_108': 268, 'version': 3, 'index_offset': 20480}
+  rsrc off=0x00006000 idxlen=0x04e00000 extent=0x04e00000 sha256=322f784ae0d6a2d4
+  osos off=0x04e07000 idxlen=0x00a1ba53 extent=0x00a1ca53 sha256=190ec50a1c25d79d [IMG1 fmt 3 body=0xa1b5e8 data=0xa1c253 cert@0xa1b670+0xbe3; idxlen == DataLength-0x800]
+  aupd off=0x05824000 idxlen=0x0011d8c0 extent=0x0011d8b3 sha256=f1003235b7e1dbce [IMG1 fmt 3 body=0x11c444 data=0x11d0b3 cert@0x11c4d0+0xbe3; idxlen != DataLength-0x800]
+  hash off=0x05942000 idxlen=0x00001000 extent=0x00001000 sha256=f47a8ec3e9aff231
+ref Firmware-35.9.0.4 size 93601792 header {'stop_banner': True, 'copyright': 'Copyright(C) 2001 Apple Computer, Inc.', 'hdr_magic': ']ih[', 'dir_offset': 16384, 'u16_108': 268, 'version': 3, 'index_offset': 20480}
+  rsrc off=0x00006000 idxlen=0x04e00000 extent=0x04e00000 sha256=322f784ae0d6a2d4  user:IDENTICAL
+  osos off=0x04e07000 idxlen=0x00a1ba53 extent=0x00a1ca53 sha256=190ec50a1c25d79d [IMG1 fmt 3 body=0xa1b5e8 data=0xa1c253 cert@0xa1b670+0xbe3; idxlen == DataLength-0x800]  user:IDENTICAL
+  aupd off=0x05824000 idxlen=0x0011c8b3 extent=0x0011d8b3 sha256=f1003235b7e1dbce [IMG1 fmt 3 body=0x11c444 data=0x11d0b3 cert@0x11c4d0+0xbe3; idxlen == DataLength-0x800]  user:IDENTICAL
+  hash off=0x05942000 idxlen=0x00001000 extent=0x00001000 sha256=f47a8ec3e9aff231  user:IDENTICAL
+  header 0..0x5000 identical to user: True
+  index slot 2 differs: user 21415441647075610100000000408205c0d81100000000080000000000000000005001000800d87f / ref 21415441647075610000000000408205b3c81100000000080000000000000000005001000800d87f
+  index slot 4 differs: user 000000000000000000000000000000004010000000000000000000000000000000000000ffffffff / ref 000000000000000000000000000000000000000000000000000000000000000000000000ffffffff
+  aupd: user idxlen 0x11d8c0 (flags 1) vs IMG1 total 0x11d8b3; user aupd[:0x11d8b3] == Firmware-35.9.0.4 aupd: True; user idxlen == round16(total): True; bytes after the IMG1 up to idxlen: 00000000000000000000000000
+ref Firmware-38.9.0.5 size 95735808 header {'stop_banner': True, 'copyright': 'Copyright(C) 2001 Apple Computer, Inc.', 'hdr_magic': ']ih[', 'dir_offset': 16384, 'u16_108': 268, 'version': 3, 'index_offset': 20480}
+  rsrc off=0x00006000 idxlen=0x05000000 extent=0x05000000 sha256=bc1155f568d2cff8  user:differs
+  osos off=0x05007000 idxlen=0x00a24163 extent=0x00a25163 sha256=a0bc3cabd662c313 [IMG1 fmt 3 body=0xa23d00 data=0xa24963 cert@0xa23d80+0xbe3; idxlen == DataLength-0x800]  user:differs
+    header+body 0xa24500 B sha256=3ef43a0fb223b28f -> RepriseOS pin (10634496 B): MATCH
+  aupd off=0x05a2d000 idxlen=0x0011c8b3 extent=0x0011d8b3 sha256=f95b50f9a65aa8c9 [IMG1 fmt 3 body=0x11c448 data=0x11d0b3 cert@0x11c4d0+0xbe3; idxlen == DataLength-0x800]  user:differs
+    header+body 0x11cc50 B sha256=c49b4796d9370b80 -> RepriseOS pin (1166416 B): MATCH
+  hash off=0x05b4b000 idxlen=0x00001000 extent=0x00001000 sha256=f47a8ec3e9aff231  user:IDENTICAL
+  header 0..0x5000 identical to user: True
+  index slot 0 differs: user 214154416372737200000000006000000000e00400000000000e0000eb2aa031000000000800fa68 / ref 214154416372737200000000006000000000000500000000000e00000f5ac243000000000800da68
+  index slot 1 differs: user 21415441736f736f000000000070e00453baa100000000080000000000000000005001000800cd7e / ref 21415441736f736f00000000007000056341a200000000080000000000000000005001000800cc7e
+  index slot 2 differs: user 21415441647075610100000000408205c0d81100000000080000000000000000005001000800d87f / ref 21415441647075610000000000d0a205b3c81100000000080000000000000000005001000800d87f
+  index slot 3 differs: user 2141544168736168000000000020940500100000000000000000000000f00f000000000060056e00 / ref 21415441687361680000000000b0b40500100000000000000000000000f00f000000000078056e00
+  index slot 4 differs: user 000000000000000000000000000000004010000000000000000000000000000000000000ffffffff / ref 000000000000000000000000000000000000000000000000000000000000000000000000ffffffff
+  aupd: user idxlen 0x11d8c0 (flags 1) vs IMG1 total 0x11d8b3; user aupd[:0x11d8b3] == Firmware-38.9.0.5 aupd: False; user idxlen == round16(total): True; bytes after the IMG1 up to idxlen: 00000000000000000000000000
+user partition after the last entry (0x5943000): 25781 non-zero 4K blocks first 0x5943000 last 0xbfff000

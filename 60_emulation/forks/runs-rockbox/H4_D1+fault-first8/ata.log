@@ -1,0 +1,52 @@
+t=          0us PROFILE identify=/home/denken/ipod7g-hitachi-investigation/10_hitachi/ata/identify_info.bin smart=(qemu default) strict=1 no_lba48=0 busy_ms=0 image_sectors=78140160
+t=          0us PROFILE fault injection: fail every 0 / first 8 media R/W commands with ERR, error=0x84 (ASSUMPTION, not a measured property)
+t=          0us PROFILE irq model: ATA_IRQ bits per INTRQ=0x05 (fork default 0x05, pre-fork 0x01) devirq_nondata=1 devirq_delay_ms=0
+t=          0us PROFILE id: w47=0x8010 w49=0x0f00 w53=0x0007 w60-61=78140160 w63=0x0007 w64=0x0003 w82=0x7069 w83=0x7408 w84=0x6002 w85=0x7069 w86=0x3408 w88=0x0407 w93=0x0000 w100-103=78140160 w106=0x0000 w255=0xd6a5
+t=      35831us REG ATA_CFG = 0x00000001
+t=      54159us REG ATA_CFG = 0x00000000
+t=      74181us REG ATA_SWRST = 0x00000001
+t=      94126us REG ATA_SWRST = 0x00000000
+t=     414459us REG ATA_PIO_TIME = 0x000191f7
+t=     414494us REG ATA_CFG = 0x00000040
+t=     414693us #1 CMD 0xec IDENTIFY DEVICE             feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=     414715us INTRQ after CMD 0xec: status=0x58 error=0x00
+t=     414718us     -> status=0x58 error=0x00
+t=     414939us REG ATA_PIO_TIME = 0x00002072
+t=     414992us REG ATA_UDMA_TIME = 0x02030a52
+t=     415063us #2 CMD 0xef SET FEATURES                feat=0x03 cnt=66 lba=1 dev=0xa0 [transfer mode UDMA2] => executed by drive model
+t=     415067us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     415070us     -> status=0x50 error=0x00
+t=     415104us #3 CMD 0xef SET FEATURES                feat=0x02 cnt=256 lba=1 dev=0xa0 [sub 0x02 value 0x00] => executed by drive model
+t=     415113us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     415116us     -> status=0x50 error=0x00
+t=     415133us #4 CMD 0xef SET FEATURES                feat=0xaa cnt=256 lba=1 dev=0xa0 [sub 0xaa value 0x00] => executed by drive model
+t=     415136us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     415138us     -> status=0x50 error=0x00
+t=     415154us #5 CMD 0xef SET FEATURES                feat=0x05 cnt=128 lba=1 dev=0xa0 [sub 0x05 value 0x80] => executed by drive model
+t=     415159us INTRQ after CMD 0xef: status=0x50 error=0x00
+t=     415162us     -> status=0x50 error=0x00
+t=     415178us #6 CMD 0xec IDENTIFY DEVICE             feat=0x05 cnt=128 lba=1 dev=0xa0 => executed by drive model
+t=     415181us INTRQ after CMD 0xec: status=0x58 error=0x00
+t=     415183us     -> status=0x58 error=0x00
+t=     416407us #7 CMD 0xc8 READ DMA                    feat=0x05 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => INJECTED FAULT: ERR, error=ICRC|ABRT (assumed signal-integrity model)
+t=     416445us INTRQ after CMD 0xc8: status=0x41 error=0x84  <-- ERROR
+t=     416500us REG device control = 0x06 (nIEN=1 SRST=1)
+t=     416533us REG device control = 0x00 (nIEN=0 SRST=0)
+t=     416966us #8 CMD 0xc8 READ DMA                    feat=0x00 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => INJECTED FAULT: ERR, error=ICRC|ABRT (assumed signal-integrity model)
+t=     416977us INTRQ after CMD 0xc8: status=0x41 error=0x84  <-- ERROR
+t=     416998us REG device control = 0x06 (nIEN=1 SRST=1)
+t=     417014us REG device control = 0x00 (nIEN=0 SRST=0)
+t=     417371us #9 CMD 0xc8 READ DMA                    feat=0x00 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => INJECTED FAULT: ERR, error=ICRC|ABRT (assumed signal-integrity model)
+t=     417380us INTRQ after CMD 0xc8: status=0x41 error=0x84  <-- ERROR
+t=     417387us REG device control = 0x06 (nIEN=1 SRST=1)
+t=     417403us REG device control = 0x00 (nIEN=0 SRST=0)
+t=     417760us #10 CMD 0xc8 READ DMA                    feat=0x00 cnt=1 lba=0 dev=0xe0 [LBA28, 4KiB-aligned=NO] => INJECTED FAULT: ERR, error=ICRC|ABRT (assumed signal-integrity model)
+t=     417773us INTRQ after CMD 0xc8: status=0x41 error=0x84  <-- ERROR
+t=     417780us REG device control = 0x06 (nIEN=1 SRST=1)
+t=     417795us REG device control = 0x00 (nIEN=0 SRST=0)
+t=    7414939us #11 CMD 0xe7 FLUSH CACHE                 feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=    7415111us     -> status=0xc0 error=0x00
+t=    7415172us INTRQ after CMD 0xe7: status=0x50 error=0x00
+t=    7415432us #12 CMD 0xe0 STANDBY IMMEDIATE           feat=0x00 cnt=1 lba=1 dev=0xa0 => executed by drive model
+t=    7415450us INTRQ after CMD 0xe0: status=0x40 error=0x00
+t=    7415463us     -> status=0x40 error=0x00
